@@ -8,7 +8,7 @@ title: "Contact"
 | **Peter's office** | 414 Steacie | ext. 7561 | [peter_gordon@carleton.ca](mailto:peter_gordon@carleton.ca) |
 | **Grad office** | 414 Steacie | ext. 3837 | |
 | **Synthesis lab** | 330 Steacie | ext. 3846 | |
-| **Deposition lab** ([CU Nanofab](http://nanofab.barrylab.ca/)) | 5041B Minto | wet lab ext. 8318, clean room ext. 1066 | |
+| **Deposition lab** ([CU Nanofab](https://nanofab.barrylab.ca/)) | 5041B Minto | wet lab ext. 8318, clean room ext. 1066 | |
 
 ## Shipping address
 

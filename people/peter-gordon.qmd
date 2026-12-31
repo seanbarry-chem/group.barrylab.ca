@@ -9,7 +9,7 @@ subtitle: "Facility Administrator, CU Nanofab"
 
 Peter "**Jorge**" Gordon (he/him)
 
-I am the Facility Administrator of the [CU Nanofab](http://nanofab.barrylab.ca/). I run fee-for-service experiments and coordinate research with academic and industry partners. A key part of my role is ensuring that the Nanofab remains not only functional but regularly upgraded, giving our users a growing set of tools for fabrication and characterization.
+I am the Facility Administrator of the [CU Nanofab](https://nanofab.barrylab.ca/). I run fee-for-service experiments and coordinate research with academic and industry partners. A key part of my role is ensuring that the Nanofab remains not only functional but regularly upgraded, giving our users a growing set of tools for fabrication and characterization.
 
 I am also the ALD tool manager for the Barry Lab.
 

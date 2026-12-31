@@ -39,4 +39,3 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 - Preview locally with `quarto preview`. Stage drafts for review in [web-lab](https://github.com/seanbarry-chem/web-lab).
 
 - The logo, wordmark and icon in `assets/brand/` are shared by every barrylab.ca site. Use them unchanged.
-- Turn on Enforce HTTPS in Settings → Pages once the certificate is issued.
