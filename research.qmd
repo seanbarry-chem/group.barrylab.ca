@@ -2,43 +2,29 @@
 title: "Research"
 ---
 
-Our group is mainly interested in the development of precursors and processes for atomic layer deposition (ALD); we were the first academic research group in Canada to work in this field.
+We develop precursors and processes for atomic layer deposition (ALD), and we were the first academic research group in Canada to work in this field. As synthetic chemists, we want to know how a molecule falls apart, what it does when it meets a surface, and how to use both to design a better process. Our work over the last three years falls into three connected themes.
 
-As synthetic chemists, we try to determine the mechanism of the surface chemistry and thermal decomposition routes to better design precursors and tune our processes. We look at many different processes and target films, but some themes can broadly be drawn through our work.
+## Mechanism
 
-## Stepwise mechanistic chemistry
+How a precursor decomposes tells us how to improve it. For volatile molybdenum(VI) imides, we found that thermolysis starts when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step, and raised thermal stability by 21 to 38 °C.
 
-Mechanistic understanding allows a significant advantage to an ALD process: knowing how thermolysis occurs permits redesign of precursors or processes to exploit the mechanism to tune processes.
+We then compared [bis(imido), dioxo, and mixed imido-oxo molybdenum compounds](https://doi.org/10.1021/acs.chemmater.4c02689) that carry iminopyridine ligands. All of them release the free ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to design out when a precursor has to survive heating.
 
-The standard mechanistic steps in metal-organic chemistry can illuminate thermal chemistry and surface chemistry. Our group has [published a perspective article](https://doi.org/10.1021/acs.accounts.8b00012) on this topic, and has used this understanding to detail surface and thermal chemistry, for instance, in [Co metal](https://doi.org/10.1021/acs.chemmater.1c00877) and [MoN](https://doi.org/10.1116/6.0002830) deposition chemistry.
+## Small molecule inhibitors
 
-## Group 11 compounds
+Area-selective ALD grows a film on one material and not on its neighbour. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.
 
-![](images/P2.png){.float-end .ms-3 fig-alt="Structure of a group 11 precursor"}
+- **They protect metals.** NHCs delivered from the vapour phase [prefer metals to dielectrics](https://doi.org/10.1021/acs.chemmater.4c00412), including cobalt and ruthenium, so zinc oxide can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma then removes the NHC.
+- **They can be tuned.** Thermal analysis of [19 NHC derivatives](https://doi.org/10.1116/6.0004886) showed that heavier molecules are less volatile, and that bulk at the nitrogen atoms changes the temperature at which the carbene is released.
+- **They reshape surfaces.** A single exposure to an NHC can [smooth rough gold](https://doi.org/10.1021/acsnano.4c17517) at the ångström scale, without adding or removing metal. We call this atomic layer restructuring.
 
-We have been interested in group 11 metals for several years, and have contributed to precursor and process design for copper and gold metal ALD solutions.
+## Precursors
 
-We employ guanidinates, iminopyrrolidinates, and silylamides as anionic ligands for copper metal precursors, occasionally employing carbenes as a neutral coordination ligand to complete the coordination environment for Cu(I). The best example of a precursor is a hexamethyldisilazido N-heterocyclic carbene copper(I) that deposits [using a thermal process on a noble metal](https://doi.org/10.1039/C4TC01418A) or [with plasma hydrogen](https://doi.org/10.1021/cm400215q) on silicon and glass.
+A good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.
 
-We have also reported the first ALD deposition of [gold metal using plasma oxygen and water](https://doi.org/10.1021/acs.chemmater.5b04562), with follow-up examples of [hydrogen plasma](https://doi.org/10.1021/acsami.9b10848) and [ozone](https://doi.org/10.1039/D0NR01092H) processes. These processes use a trimethyl trimethylphosphine gold(III) precursor that is a liquid at room temperature and exhibits surprising stability to oxygen and water.
+Molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal that is more than 90% molybdenum, and the result depends on the substrate: oxygen in the film helps to remove the carbon.
 
-## Ligand design
-
-We developed iminopyrrolidinate ligands as an answer to the low-temperature thermolysis that can occur in amidinates and guanidinates. This took a LOT of thermolysis, modeling, and grad-student-hours. It might be my favourite chemistry we've done. The key message is:
-
-- iminopyrrolidinates tend to raise precursor thermolysis temperature by about 200°C
-
-Barry, S. T. Amidinates, Guanidinates and Iminopyrrolidinates: Understanding Precursor Thermolysis to Design a Better Ligand. *Coord. Chem. Rev.* **2013**, *257*, 3192–3201. [10.1016/j.ccr.2013.03.015](https://doi.org/10.1016/j.ccr.2013.03.015)
-
-## Precursors for CVD and ALD
-
-In general, our group stays up at night worrying about five things: melting point, chemical reactivity, thermal stability, volatility, and self-limiting behaviour. We want to control these in all of our precursors. The key messages are:
-
-- thermal stability is key
-- "chemical reactivity" can mean both chemisorption as well as chemical potential of the surface moiety
-- designing precursors is not complicated, but it is difficult
-
-Koponen, S. E.; Gordon, P. G.; Barry, S. T. Principles of Precursor Design for Vapour Deposition Methods. *Polyhedron* **2016**, *108*, 59–66. [10.1016/j.poly.2015.08.024](https://doi.org/10.1016/j.poly.2015.08.024)
+The mechanistic work above feeds straight back into this. Each decomposition pathway we identify becomes a design rule for the next ligand.
 
 ## Funding
 
