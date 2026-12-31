@@ -8,6 +8,12 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 **B2.** Barry, S. T. Atomic Layer Processing: A free, interactive textbook for everyday use, **2026** URL: [atomiclayerprocessing.ca](https://atomiclayerprocessing.ca/)
 
+**P10.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes. *Patent Application* **2026**. No.: [US 19/690,954](https://patents.google.com/patent/US20260305196A1/en). Same family as P8.
+
+**P9.** Crudden, C. M.; Barry, S. T.; Ragogna, P. J.; Singh, I.; Veinot, A. J.; Goodwin, E. R.; Gordon, P. G.; Zhang, T.; McBreen, P.; Lomax, J. T. Method of Selective Deposition of Small Molecules on Metal Surfaces. *Patent* **2026**. No.: [US 12,734,548](https://patents.google.com/patent/US12734548B2/en)
+
+**P8.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes, reactants and deposition assemblies. *Patent* **2026**. No.: [US 12,677,607](https://patents.google.com/patent/US12677607B2/en)
+
 **112.** An, K.; Lawford, K. G.; Gu, B.; Patil, A. H.; Rogers, A. D.; Barry, S. T.; Lee, H.-B.-R. Atomic Layer Deposition of Molybdenum Carbide and Substrate-dependent Reduction to Metallic Molybdenum. *J. Mater. Chem. C* **2026**, *14*,10006–10019. DOI: [10.1039/D6TC00454G](https://doi.org/10.1039/D6TC00454G)
 
 **111.** Goodwin, E. R.; Barry, S. T. Surface Precursor Decomposition for Practical Applications. *Encycl. Interfacial Chem.* **2026**, *in press*. DOI: [10.1016/B978-0-443-27509-8.00007-3](https://doi.org/10.1016/B978-0-443-27509-8.00007-3)
@@ -16,7 +22,7 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 **110.** Bakiro, M. Y.; Lomax, J. T.; Nguyen, J.; Alonso, M. P.; Parsons, G. N.; Barry, S. T. Molecular Layer Deposition of an Aluminum Formate Metal−Organic Framework for Selective Carbon Dioxide Capture. *Chem. Mater.* **2025**, *37*, 9451–9459. DOI: [10.1021/acs.chemmater.5c02016](https://doi.org/10.1021/acs.chemmater.5c02016)
 
-**P7.** Crudden, C. M.; Barry, S. T.; Goodwin, E. R.; Ragogna, P. J.; Lomax, J. T.; Hedberg, Y.; Yang, M. S.; Senanayake, W.; Auzeroll, J.; Laundry-Mottiar, L.; Suduwella, T. M. Carbene-Functionalized Composite Materials. *Patent Application* **2025**. No.: US 12,409,473 B2
+**P7.** Crudden, C. M.; Barry, S. T.; Goodwin, E. R.; Ragogna, P. J.; Lomax, J. T.; Hedberg, Y.; Yang, M. S.; Senanayake, W.; Mauzeroll, J.; Laundry-Mottiar, L.; Suduwella, T. M. Carbene-Functionalized Composite Materials. *Patent* **2025**. No.: [US 12,409,473](https://patents.google.com/patent/US12409473B2/en)
 
 **109.** Goodwin, E.; Bentley, J. N.; Bakiro, M.; Aloisio, M. D.; Lomax, J. T.; Singh, I.; Veinot, A. J.; Nezamzedah, A.; Ragogna, P. J.; Crudden, C. M.; Barry, S. T. Benzimidazolium Hydrogen Carbonate Salts – Investigation of Thermal Properties in the Context of Small Molecule Inhibitors. *J. Vac. Sci. Technol. A* **2025**, *43*, 062403*.* DOI: [10.1116/6.0004886](https://doi.org/10.1116/6.0004886) Preprint DOI: [10.26434/chemrxiv-2025-d12p7](https://doi.org/10.26434/chemrxiv-2025-d12p7)
 
@@ -36,11 +42,7 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 ## 2023
 
-**P6.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon P. G. Vapor deposition processes, reactants and deposition assemblies. *Patent Application* **2023**. No.: [US18/190,542](https://patents.google.com/patent/US20230307239A1/en)
-
 **102.** Lawford, K. G.; Land, M. A.; Goodwin, E.; Robertson, K. N.; Barry, S. T. Synthesis, Characterization, and Single-Crystal X‑ray Structures of Refractory Metal Compounds as Precursors for the Single-Source Chemical Vapor Deposition of Metal Nitrides. *Inorg. Chem.* **2023**, *62*, 21061–21073. DOI: [10.1021/acs.inorgchem.3c02841](https://doi.org/10.1021/acs.inorgchem.3c02841) Preprint DOI: [10.26434/chemrxiv-2023-sq846](https://doi.org/10.26434/chemrxiv-2023-sq846)
-
-**P5.** Crudden, C. M.; Barry, S. T.; Ragogna, P. J.; Singh, I.; Veinot, A. R.; Goodwin, E. R.; Gordon, P. G.; Zhang, T.; McBreen, P.; Lomax, J. Method of Selective Deposition of Small Molecules on Metal Surfaces. *Patent Application* **2023**. No.: [US18/137,538](https://patents.google.com/patent/US20230381812A1/en)
 
 **101.** Land, M. A.; Lomax, J. T.; Barry, S. T. Low-Temperature, Single-Source, Chemical Vapor Deposition of Molybdenum Nitride Thin Films. *J. Vac. Sci. Technol. A* **2023**, *41*, 053403. DOI: [10.1116/6.0002830](https://doi.org/10.1116/6.0002830) Preprint DOI: [10.26434/chemrxiv-2023-f5gck](https://doi.org/10.26434/chemrxiv-2023-f5gck)
 
@@ -54,7 +56,7 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 ## 2022
 
-Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kessler, V.; O’Brien, N. Synthesis, Structure, and Thermal Properties of Volatile Group 11 Triazenides as Potential Precursors for Vapor Deposition. *Inorg. Chem.* **2022**, *61*, 20804. DOI: [10.1021/acs.inorgchem.2c03071](https://doi.org/10.1021/acs.inorgchem.2c03071) Preprint DOI: [10.26434/chemrxiv-2022-33s1j](https://doi.org/10.26434/chemrxiv-2022-33s1j)
+Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kessler, V.; O’Brien, N. Synthesis, Structure and Thermal Properties of Volatile Group 11 Triazenides as Potential Precursors for Vapor Deposition. *ChemRxiv Preprint* **2022**. Preprint DOI: [10.26434/chemrxiv-2022-33s1j](https://doi.org/10.26434/chemrxiv-2022-33s1j)
 
 **96.** Land, M. A.; Bačić, G.; Robertson, K. N.; Barry, S. T. The Origin of Decomposition in a Family of Molybdenum Precursor Compounds. *Inorg. Chem.* **2022**, *61*, 16607–16621*.* DOI: [10.1021/acs.inorgchem.2c01967](https://doi.org/10.1021/acs.inorgchem.2c01967) Preprint DOI: [10.26434/chemrxiv-2022-4gs50](https://chemrxiv.org/engage/chemrxiv/article-details/6290eed7d5041877adc5467e)
 
@@ -65,6 +67,8 @@ Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kess
 **93.** Wree, J.-L.; Glauber, J.-P.; Zanders, D.; Rogalla, D.; Becher, M.; Griffiths, M. B. E.; Ostendorf, A.; Barry, S. T.; Ney, A.; Devi A. Ferromagnetic Cobalt Disulfide: A CVD Pathway Toward High-Quality and Phase-Pure Thin Films. *ACS Appl. Electron. Mater.* **2022**, *4*, 3772–3779. DOI: [10.1021/acsaelm.2c00685](https://doi.org/10.1021/acsaelm.2c00685)
 
 **92.** Veinot, A. J.; Griffiths, M. B. E.; Singh, I.; Zurakowski, J. A.; Lummis, P. A.; Barry, S. T.; Crudden, C. M. Evaluating the thermal behaviour of benzimidazolylidene sources for thin-film applications. *Mater. Adv.* **2022**, *3*, 6446-6450. DOI: [10.1039/D2MA00413E](https://doi.org/10.1039/D2MA00413E)
+
+**P6.** Barry, S. T.; Wasslen, Y. A. M.; Rahtu, A. H. ALD of metal-containing films using cyclopentadienyl compounds. *Patent Application* **2022**. No.: [US 17/448,787](https://patents.google.com/patent/US20220178027A1/en). Same family as P2.
 
 **91.** (Invited) Barry, S. T.; Gordon, P. G.; Vandalon, V. Common Precursors and Surface Mechanisms for Atomic Layer Deposition. *Comprehensive Organometallic Chemistry IV* **2022**, *14*, 534-552. DOI: [10.1016/B978-0-12-820206-7.00117-7](https://doi.org/10.1016/B978-0-12-820206-7.00117-7)
 
@@ -91,6 +95,8 @@ Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kess
 **82.** Griffiths, M. B. E.; Dubrawski, Z. S.; Gordon, P. G.; Junige, M.; Barry, S. T. Thermal Ranges and Figures of Merit for Gold-Containing Precursors For ALD.*J. Vac. Sci. Technol. A* **2021**, *39*, 022401. DOI: [10.1116/6.0000707](https://doi.org/10.1116/6.0000707) Preprint DOI: [10.26434/chemrxiv.13077386.v1](https://doi.org/10.26434/chemrxiv.13077386.v1)
 
 ## 2016 – 2020
+
+**P5.** Adermann, T.; Loeffler, D.; Limburg, C.; Abels, F.; Wilmer, H.; Gill, M. A.; Griffiths, M. B. E.; Barry, S. T. Process for the Generation of Thin Inorganic Films. *Patent* **2020**. No.: [US 10,801,105](https://patents.google.com/patent/US10801105B2/en)
 
 **81.** Popov, G.; Bačić, G.; Mattinen, M.; Manner, M.; Lindström, H.; Seppänen, H.; Suihkonen, S.; Vehkamäki, M.; Kemell, M.; Jalkanen, P.; Mizohata, K.; Räisänen, J.; Leskelä, M.; Koivula, H. M.; Barry, S. T.; Ritala, M. Atomic Layer Deposition of PbS Thin Films at Low Temperatures. *Chem. Mater.* **2020**, *32*, 8216–8228. DOI: [10.1021/acs.chemmater.0c01887](https://doi.org/10.1021/acs.chemmater.0c01887)
 
@@ -136,7 +142,7 @@ Rouf, P.; O’Brien, N. J.; Buttera, S. C.; Barry, S. T.; Pedersen, H. Depositio
 
 **61.** Coyle, J. P.; Sirianni, E. R.; Korobkov, I.; Yap, G. P. A.; Dey, G.; Barry, S. T. Study of Monomeric Copper Complexes Supported by N-Heterocyclic and Acyclic Diamino Carbenes. *Organometallics* **2017**, *36*, 2800–2810. DOI: [10.1021/acs.organomet.7b00292](https://pubs.acs.org/doi/abs/10.1021/acs.organomet.7b00292)
 
-**P3.** Adermann, T.; Loeffler, D.; Limburg, C.; Abels, F.; Wilmer, H.; Gill, M. A.; Griffiths, M. B. E.; Barry, S. T. Process for the Generation of Thin Inorganic Films, *Patent Application* **2016**. No.: [WO/2017/089230](https://encrypted.google.com/patents/WO2017089230A1). Granted as US 10,801,105 (2020).
+**P4.** Barry, S. T.; Coyle, J. P.; Clark, T. J.; Hastie, J. J. M. Group 11 Mono-Metallic Precursor Compounds and Use Thereof in Metal Deposition. *Patent Application* **2017**. No.: [US 15/274,997](https://patents.google.com/patent/US20170073361A1/en). Same family as P3.
 
 **60.** Guay, J.-M.; CalaLesina, A.; Gordon, P. G.; Baxter, J.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Plasmonic Coloring of Noble Metals Rendered by Picosecond Laser Exposure. *Proc. of SPIE* **2017**, 10094. DOI: [10.1117/12.2252302](https://doi.org/10.1117/12.2252302)
 
@@ -149,6 +155,8 @@ Rouf, P.; O’Brien, N. J.; Buttera, S. C.; Barry, S. T.; Pedersen, H. Depositio
 **56.** (Invited) Pallister, P. J.; Barry, S. T. Surface Chemistry of Group 11 Atomic Layer Deposition Precursors on Silica using Solid-State Nuclear Magnetic Resonance Spectroscopy. *J. Chem. Phys.* **2017**, *146*, 052812. DOI: [10.1063/1.4968021](https://doi.org/10.1063/1.4968021)
 
 Yao, Y.; Coyle, J. P.; Barry, S. T.; Zaera, F. Effect of the nature of the substrate on the surface chemistry of atomic layer deposition precursors. *J. Chem. Phys.* **2017**, *146* (5). DOI: [10.1063/1.4966201](https://doi.org/10.1063/1.4966201)
+
+**P3.** Barry, S. T.; Coyle, J. P.; Clark, T. J.; Hastie, J. J. M. Group 11 Mono-Metallic Precursor Compounds and Use Thereof in Metal Deposition. *Patent* **2016**. No.: [US 9,453,036](https://patents.google.com/patent/US9453036B2/en)
 
 **55.** Yao, Y.; Coyle, J. P.; Barry, S. T.; Zaera, F. Thermal Decomposition of Copper Iminopyrrolidinate Atomic Layer Deposition (ALD) Precursors on Silicon Oxide Surfaces. *J. Phys. Chem. C* **2016**, *120,* 14149–14156. DOI: [10.1021/acs.jpcc.6b03818](https://doi.org/10.1021/acs.jpcc.6b03818)
 
@@ -176,7 +184,7 @@ Yao, Y.; Coyle, J. P.; Barry, S. T.; Zaera, F. Effect of the nature of the subst
 
 **44.** Huynh, K.; Laneman, S. A.; Laxman, R.; Gordon, P. G.; Barry, S. T. New Zr-containing precursors for the atomic layer deposition of ZrO~2~. *J. Vac. Sci. Technol. A* **2015**, *33,* 013001-1–013001-4. DOI: [10.1116/1.4901454](https://doi.org/10.1116/1.4901454)
 
-**P4.** Barry, S. T.; Wasslen, Y. A. M.; Rahtu, A. H. ALD of metal-containing films using cyclopentadienyl compounds. *Patent* **2014**. No.: [8795771](https://www.google.ca/patents/US8795771) (US) Related US patents: 9,273,391 (2016); 9,670,582, 9,677,175 and 9,850,575 (2017); 10,294,563 (2019); 11,155,919 (2021).
+**P2.** Barry, S. T.; Wasslen, Y. A. M.; Rahtu, A. H. ALD of metal-containing films using cyclopentadienyl compounds. *Patent* **2014**. No.: [US 8,795,771](https://patents.google.com/patent/US8795771B2/en). Related US patents: 9,273,391 (2016); 9,670,582, 9,677,175 and 9,850,575 (2017); 10,294,563 (2019); 11,155,919 (2021).
 
 **43.** Zhou, W.; Mandia, D. J.; Barry, S. T.; Albert J. Anisotropic Effective Permittivity of an Ultrathin Gold Coating on Optical Fiber in air, water and saline solutions. *Opt. Express* **2014**, *22,* 31665–31676. DOI: [10.1364/OE.22.031665](https://doi.org/10.1364/OE.22.031665)
 
@@ -203,8 +211,6 @@ Yao, Y.; Coyle, J. P.; Barry, S. T.; Zaera, F. Effect of the nature of the subst
 **32.** (Invited) Barry, S. T. Amidinates, Guanidinates and Iminopyrrolidinates: Understanding Precursor Thermolysis to Design a Better Ligand. *Coord. Chem. Rev.* **2013**, *257,* 3192–3201. DOI: [10.1016/j.ccr.2013.03.015](https://doi.org/10.1016/j.ccr.2013.03.015)
 
 **31.** Coyle, J. P.; Pallister, P. J.; Kurek, A.; Sirianni, E. R.; Yap, G. P. A.; Barry, S. T. Copper Iminopyrrolidinates: A Study of Thermal and Surface Chemistry. *Inorg. Chem.* **2013**, *52,* 910–917. DOI: [10.1021/ic3021035](https://doi.org/10.1021/ic3021035)
-
-**P2.** Barry, S. T.; Coyle, J. P.; Clark, T. J.; Hastie, J. J. M. Group 11 Mono-Metallic Precursor Compounds and Use Thereof in Metal Deposition. *Patent* **2012**. No.: [9,453,036](https://www.google.ca/patents/US9453036) (US)
 
 **30.** Zhou, W.; Mandia, D. J.; Griffiths, M. B. E.; Bialiayeu, A.; Zhang, Y.; Gordon, P. G.; Barry, S. T.; Albert, J. Polarization-Dependent Properties of the Cladding Modes of a Single Mode Fiber Covered with Gold Nanoparticles. *Opt. Express* **2013**, *21,* 245–255. DOI: [10.1364/OE.21.000245](https://doi.org/10.1364/OE.21.000245)
 
