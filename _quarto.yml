@@ -3,13 +3,18 @@ project:
   output-dir: _site
   resources:
     - CNAME
+    - assets/brand/*
 
 website:
   title: "The Barry Lab"
   description: "Atomic layer deposition and precursor chemistry at Carleton University"
   site-url: https://group.barrylab.ca
   search: true
+  favicon: assets/brand/icon.svg
   navbar:
+    title: false
+    logo: assets/brand/wordmark-dark.svg
+    logo-alt: "The Barry Lab"
     background: "#000000"
     foreground: "#FFFFFF"
     left:
@@ -30,6 +35,9 @@ website:
         href: https://barrylab.ca
   page-footer:
     center: "© 2026 The Barry Lab · [Department of Chemistry, Carleton University](https://carleton.ca/chemistry/)"
+
+filters:
+  - assets/icons.lua
 
 format:
   html:

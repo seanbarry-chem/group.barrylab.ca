@@ -23,3 +23,5 @@ $headings-font-weight: 600;
 .welcome { border-left: 4px solid $cu-red; padding-left: 1rem; font-size: 1.15rem; font-weight: 600; }
 .keywords { color: $cu-grey-dark; }
 @media (max-width: 575px) { .portrait img { float: none; margin: 0 0 1rem; } }
+.navbar-logo { max-height: 34px; }
+.home-logo { display: block; width: 260px; max-width: 100%; margin: 0 auto 1rem; }
