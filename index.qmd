@@ -6,6 +6,7 @@ title: "The group"
 
 ## News
 
+- **January 1, 2027** · [Maram](people/maram-bakiro.qmd) starts as a post-doctoral research associate in the group.
 - **2026** · Our paper on [atomic layer deposition of molybdenum carbide](https://doi.org/10.1039/D6TC00454G) is out in *J. Mater. Chem. C*.
 - **2026** · Seán's free, interactive textbook, [Atomic Layer Processing](https://atomiclayerprocessing.ca), is online.
 - **2025** · [Maram](people/maram-bakiro.qmd) is first author on [an aluminum formate MOF, grown by molecular layer deposition, for selective CO~2~ capture](https://doi.org/10.1021/acs.chemmater.5c02016) in *Chem. Mater.*
@@ -39,6 +40,13 @@ Facility Administrator, CU Nanofab
 
 :::: {.cards}
 ::: {}
+[![](images/maram2.jpg){fig-alt="Maram Bakiro"}](people/maram-bakiro.qmd)
+
+**[Maram Bakiro](people/maram-bakiro.qmd)**
+
+Post-doctoral research associate
+:::
+::: {}
 [![](images/sanne.jpg){fig-alt="Sanne Deijkers"}](people/sanne-deijkers.qmd)
 
 **[Sanne Deijkers](people/sanne-deijkers.qmd)**
@@ -57,13 +65,6 @@ Post-doctoral research associate
 ### Graduate students
 
 :::: {.cards}
-::: {}
-[![](images/maram2.jpg){fig-alt="Maram Bakiro"}](people/maram-bakiro.qmd)
-
-**[Maram Bakiro](people/maram-bakiro.qmd)**
-
-PhD candidate
-:::
 ::: {}
 [![](images/molly.jpg){fig-alt="Molly Alderman"}](people/molly-alderman.qmd)
 
