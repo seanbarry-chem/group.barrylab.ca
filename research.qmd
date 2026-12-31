@@ -6,7 +6,9 @@ We develop precursors and processes for atomic layer deposition (ALD), and we we
 
 ## Mechanism
 
-How a precursor decomposes tells us how to improve it. For volatile molybdenum(VI) imides, we found that thermolysis starts when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step, and raised thermal stability by 21 to 38 °C.
+The surface chemistry of ALD can be described with a short list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We set out this framework in [a recent book chapter](https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and we use it to work out how precursors behave and how they fail.
+
+For volatile molybdenum(VI) imides, thermolysis starts when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step, and raised thermal stability by 21 to 38 °C.
 
 We then compared [bis(imido), dioxo, and mixed imido-oxo molybdenum compounds](https://doi.org/10.1021/acs.chemmater.4c02689) that carry iminopyridine ligands. All of them release the free ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to design out when a precursor has to survive heating.
 
