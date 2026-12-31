@@ -4,42 +4,21 @@ project:
   resources:
     - CNAME
     - assets/brand/*
+    - assets/*.css
 
 website:
-  title: "The Barry Lab"
-  description: "Atomic layer deposition and precursor chemistry at Carleton University"
+  title: "Barry Lab group"
   site-url: https://group.barrylab.ca
-  search: true
-  favicon: assets/brand/icon.svg
-  navbar:
-    title: false
-    logo: assets/brand/wordmark-dark.svg
-    logo-alt: "The Barry Lab"
-    background: "#000000"
-    foreground: "#FFFFFF"
-    left:
-      - text: Group
-        href: index.qmd
-      - text: Research
-        href: research.qmd
-      - text: Publications
-        href: publications.qmd
-      - text: Collaborators
-        href: collaborators.qmd
-      - text: Teaching
-        href: teaching.qmd
-      - text: Contact
-        href: contact.qmd
-    right:
-      - text: barrylab.ca
-        href: https://barrylab.ca
-  page-footer:
-    center: "© 2026 The Barry Lab · [Department of Chemistry, Carleton University](https://carleton.ca/chemistry/)"
+  search: false
+
+year: "2026"
 
 filters:
-  - assets/icons.lua
+  - assets/page.lua
 
 format:
   html:
-    theme: [cosmo, assets/theme.scss]
-    toc: false
+    minimal: true
+    theme: none
+    template: assets/template.html
+    section-divs: true

@@ -124,6 +124,4 @@ BSc candidate
 
 We are low-key looking for interesting and cool graduate students and fourth-year Honours students. [Get in touch](contact.qmd).
 
-::: {.welcome}
-We welcome everybody, except for those who do not welcome everybody.
-:::
+**We welcome everybody, except for those who do not welcome everybody.**

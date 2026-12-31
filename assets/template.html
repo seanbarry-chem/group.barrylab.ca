@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>$pagetitle$</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="$root$/assets/brand/favicon-32.png" sizes="32x32">
+<link rel="icon" href="$root$/assets/brand/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="$root$/assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@700&display=swap">
+<link rel="stylesheet" href="$root$/assets/barrylab.css">
+<link rel="stylesheet" href="$root$/assets/group.css">
+$for(header-includes)$
+$header-includes$
+$endfor$
+</head>
+<body>
+<header class="bl-logo"><a href="https://barrylab.ca"><img src="$root$/assets/brand/wordmark-light.svg" width="494" height="71" alt="Barry Lab"></a></header>
+<div class="bl-page">
+<nav class="bl-menu" aria-label="Group pages">
+<ul>
+<li class="top"><a class="name" href="$root$/index.html"$if(at-index)$ aria-current="page"$endif$>Group</a></li>
+<li class="top"><a class="name" href="$root$/research.html"$if(at-research)$ aria-current="page"$endif$>Research</a></li>
+<li class="top"><a class="name" href="$root$/publications.html"$if(at-publications)$ aria-current="page"$endif$>Publications</a></li>
+<li class="top"><a class="name" href="$root$/collaborators.html"$if(at-collaborators)$ aria-current="page"$endif$>Collaborators</a></li>
+<li class="top"><a class="name" href="$root$/teaching.html"$if(at-teaching)$ aria-current="page"$endif$>Teaching</a></li>
+<li class="top"><a class="name" href="$root$/contact.html"$if(at-contact)$ aria-current="page"$endif$>Contact</a></li>
+</ul>
+</nav>
+<main class="bl-text">
+<h1>$title$</h1>
+$if(subtitle)$
+<p class="role">$subtitle$</p>
+$endif$
+$body$
+</main>
+<footer class="bl-foot"><p>© $year$ Barry Lab | <a href="https://carleton.ca/chemistry/">Department of Chemistry, Carleton University</a></p></footer>
+</div>
+</body>
+</html>
