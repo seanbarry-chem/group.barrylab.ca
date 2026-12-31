@@ -120,9 +120,3 @@ BSc candidate
 BSc candidate
 :::
 ::::
-
-## Join us
-
-We are low-key looking for interesting and cool graduate students and fourth-year Honours students. [Get in touch](contact.qmd).
-
-**We welcome everybody, except for those who do not welcome everybody.**
