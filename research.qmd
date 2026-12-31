@@ -2,32 +2,32 @@
 title: "Research"
 ---
 
-We develop precursors and processes for atomic layer deposition (ALD), and we were the first academic research group in Canada to work in this field. As synthetic chemists, we want to know how a molecule falls apart, what it does when it meets a surface, and how to use both to design a better process. Our work over the last three years falls into three connected themes.
+We develop precursors and processes for atomic layer deposition (ALD), and we were the first academic research group in Canada to work in this field. As synthetic chemists, we study how molecules fall apart, their surface reactivity, and how to use both to design better processes. Our work over the last three years falls into three connected themes.
 
 ## Mechanism
 
-The surface chemistry of ALD can be described with a short list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We set out this framework in [a recent book chapter](https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and we use it to work out how precursors behave and how they fail.
+The surface chemistry of ALD can be described as a list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We commonly use this framework [to discuss mechanism] (https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and it helps us to work out how precursors behave.
 
-For volatile molybdenum(VI) imides, thermolysis starts when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step, and raised thermal stability by 21 to 38 °C.
+For example, volatile molybdenum(VI) imides generally start thermolysis when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step and - in this example - raised thermal stability by 21 to 38 °C.
 
-We then compared [bis(imido), dioxo, and mixed imido-oxo molybdenum compounds](https://doi.org/10.1021/acs.chemmater.4c02689) that carry iminopyridine ligands. All of them release the free ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to design out when a precursor has to survive heating.
+We compared [bis(imido), dioxo, and mixed imido-oxo molybdenum compounds](https://doi.org/10.1021/acs.chemmater.4c02689) that carry iminopyridine ligands. All of these precursors tend to release the coordination ligand first, but β-hydrogens open up other decomposition pathways at low temperature. That is a feature to remove when a precursor has to survive heating, but one we can build in to promote thermal reactivity.
 
 ## Small molecule inhibitors
 
-Area-selective ALD grows a film on one material and not on its neighbour. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.
+Area-selective ALD grows a film on one surface and not on a neighbouring surface. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With our pals, the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.
 
-- **They protect metals.** NHCs delivered from the vapour phase [prefer metals to dielectrics](https://doi.org/10.1021/acs.chemmater.4c00412), including cobalt and ruthenium, so zinc oxide can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma then removes the NHC.
-- **They can be tuned.** Thermal analysis of [19 NHC derivatives](https://doi.org/10.1116/6.0004886) showed that heavier molecules are less volatile, and that bulk at the nitrogen atoms changes the temperature at which the carbene is released.
-- **They reshape surfaces.** A single exposure to an NHC can [smooth rough gold](https://doi.org/10.1021/acsnano.4c17517) at the ångström scale, without adding or removing metal. We call this atomic layer restructuring.
+- **They protect metals.** NHCs delivered from the vapour phase [prefer metals to dielectrics](https://doi.org/10.1021/acs.chemmater.4c00412), including cobalt and ruthenium, so different metal oxides can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma can then remove the NHC.
+- **They can be tuned.** Thermal analysis of [19 NHC derivatives](https://doi.org/10.1116/6.0004886) showed that heavier molecules are less volatile (a common rule for precursors), and that steric bulk at the nitrogen atoms changes the temperature at which the carbene is produced from its bicarbonate salt.
+- **They smooth surfaces.** A single exposure to an NHC can [smooth rough gold](https://doi.org/10.1021/acsnano.4c17517) at the Ångström scale, without adding or removing metal. We call this atomic layer restructuring (ALR).
 
 ## Precursors
 
 A good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.
 
-Molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal that is more than 90% molybdenum, and the result depends on the substrate: oxygen in the film helps to remove the carbon.
+Lately, molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride called "MoNNICa"](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal (> 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.
 
-The mechanistic work above feeds straight back into this. Each decomposition pathway we identify becomes a design rule for the next ligand.
+Our overall understanding of mechanism informs this deposition work. Each decomposition pathway we identify can become a design rule for the next precursor.
 
 ## Funding
 
-Semiconductor Research Corporation (SRC) · Carleton University · Ontario Research Fund · C2MCI · Lam Research · NSERC
+ · C2MCI · Lam Research · NSERC · 
