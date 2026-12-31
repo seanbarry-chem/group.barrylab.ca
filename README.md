@@ -16,7 +16,6 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 
 - [Derek Reid](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/derek-reid.qmd)
 - [Dexter Dimova](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/dexter-dimova.qmd)
-- [Eden Goodwin](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/eden-goodwin.qmd)
 - [Maram Bakiro](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/maram-bakiro.qmd)
 - [Marshall Atherton](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/marshall-atherton.qmd)
 - [Molly Alderman](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/molly-alderman.qmd)

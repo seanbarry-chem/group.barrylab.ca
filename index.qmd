@@ -7,10 +7,11 @@ title: "The group"
 ## News
 
 - **January 1, 2027** · [Maram](people/maram-bakiro.qmd) starts as a post-doctoral research associate in the group.
+- **December 2026** · Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in Precursor chemistry.
 - **2026** · Our paper on [atomic layer deposition of molybdenum carbide](https://doi.org/10.1039/D6TC00454G) is out in *J. Mater. Chem. C*.
 - **2026** · Seán's free, interactive textbook, [Atomic Layer Processing](https://atomiclayerprocessing.ca), is online.
 - **2025** · [Maram](people/maram-bakiro.qmd) is first author on [an aluminum formate MOF, grown by molecular layer deposition, for selective CO~2~ capture](https://doi.org/10.1021/acs.chemmater.5c02016) in *Chem. Mater.*
-- **2025** · [Eden](people/eden-goodwin.qmd) is first author on [restructuring gold surfaces with N-heterocyclic carbenes](https://doi.org/10.1021/acsnano.4c17517) in *ACS Nano*.
+- **2025** · Eden Goodwin is first author on [restructuring gold surfaces with N-heterocyclic carbenes](https://doi.org/10.1021/acsnano.4c17517) in *ACS Nano*.
 - **2025** · Our work with the Crudden and Ragogna groups on carbene-functionalized composite materials received US patent 12,409,473.
 
 See [all publications and patents](publications.qmd).
@@ -83,13 +84,6 @@ PhD candidate
 [![](images/dex-2.jpg){fig-alt="Dexter Dimova"}](people/dexter-dimova.qmd)
 
 **[Dexter Dimova](people/dexter-dimova.qmd)**
-
-PhD candidate
-:::
-::: {}
-[![](images/eden2.jpg){fig-alt="Eden Goodwin"}](people/eden-goodwin.qmd)
-
-**[Eden Goodwin](people/eden-goodwin.qmd)**
 
 PhD candidate
 :::
