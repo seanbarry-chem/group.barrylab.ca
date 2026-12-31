@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+// Same palette as atomiclayerprocessing.ca
+$cu-red: #E91C24;
+$cu-grey-dark: #4D4D4D;
+$primary: $cu-red;
+$secondary: $cu-grey-dark;
+$link-color: #C4141B;
+$body-color: #1A1A1A;
+$headings-color: #000000;
+$font-family-sans-serif: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 4px solid $cu-red; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 1.25rem; margin: 1rem 0 2rem; }
+.cards > div { border-top: 3px solid #000; background: #F7F7F7; padding: 0.9rem; }
+.cards p { margin-bottom: 0.3rem; }
+.cards img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.cards.logos img { object-fit: contain; background: #fff; }
+.cards.logos { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.cards.logos img { height: 130px; aspect-ratio: auto; }
+.portrait img { width: 200px; float: right; margin: 0 0 1rem 1.5rem; }
+.welcome { border-left: 4px solid $cu-red; padding-left: 1rem; font-size: 1.15rem; font-weight: 600; }
+.keywords { color: $cu-grey-dark; }
+@media (max-width: 575px) { .portrait img { float: none; margin: 0 0 1rem; } }

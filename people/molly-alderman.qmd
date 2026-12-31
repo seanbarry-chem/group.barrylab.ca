@@ -1,0 +1,14 @@
+---
+title: "Molly Alderman"
+subtitle: "PhD candidate"
+---
+
+::: {.portrait}
+![](https://carleton.ca/barrylab/wp-content/uploads/molly-400-1-200x200.jpg){fig-alt="Molly Alderman"}
+:::
+
+Molly "**Malderman**" Alderman (PhD candidate, she/her) came to Carleton after completing her BSc at the University of Florida, where she worked on molybdenum disulfide precursor synthesis with the [McElwee-White group](https://lmwhite.chem.ufl.edu/).
+
+Currently, she is working with [Lam Research](https://www.lamresearch.com/) on transition metal precursor chemistry and investigating small molecule inhibitors (SMIs) for area-selective ALD.
+
+[molly.alderman@carleton.ca](mailto:molly.alderman@carleton.ca) · [ORCID](https://orcid.org/0000-0002-4103-9951)

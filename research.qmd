@@ -1,0 +1,45 @@
+---
+title: "Research"
+---
+
+Our group is mainly interested in the development of precursors and processes for atomic layer deposition (ALD); we were the first academic research group in Canada to work in this field.
+
+As synthetic chemists, we try to determine the mechanism of the surface chemistry and thermal decomposition routes to better design precursors and tune our processes. We look at many different processes and target films, but some themes can broadly be drawn through our work.
+
+## Stepwise mechanistic chemistry
+
+Mechanistic understanding allows a significant advantage to an ALD process: knowing how thermolysis occurs permits redesign of precursors or processes to exploit the mechanism to tune processes.
+
+The standard mechanistic steps in metal-organic chemistry can illuminate thermal chemistry and surface chemistry. Our group has [published a perspective article](https://doi.org/10.1021/acs.accounts.8b00012) on this topic, and has used this understanding to detail surface and thermal chemistry, for instance, in [Co metal](https://doi.org/10.1021/acs.chemmater.1c00877) and [MoN](https://doi.org/10.1116/6.0002830) deposition chemistry.
+
+## Group 11 compounds
+
+![](https://carleton.ca/barrylab/wp-content/uploads/P2-240x209.png){.float-end .ms-3 fig-alt="Structure of a group 11 precursor"}
+
+We have been interested in group 11 metals for several years, and have contributed to precursor and process design for copper and gold metal ALD solutions.
+
+We employ guanidinates, iminopyrrolidinates, and silylamides as anionic ligands for copper metal precursors, occasionally employing carbenes as a neutral coordination ligand to complete the coordination environment for Cu(I). The best example of a precursor is a hexamethyldisilazido N-heterocyclic carbene copper(I) that deposits [using a thermal process on a noble metal](https://doi.org/10.1039/C4TC01418A) or [with plasma hydrogen](https://doi.org/10.1021/cm400215q) on silicon and glass.
+
+We have also reported the first ALD deposition of [gold metal using plasma oxygen and water](https://doi.org/10.1021/acs.chemmater.5b04562), with follow-up examples of [hydrogen plasma](https://doi.org/10.1021/acsami.9b10848) and [ozone](https://doi.org/10.1039/D0NR01092H) processes. These processes use a trimethyl trimethylphosphine gold(III) precursor that is a liquid at room temperature and exhibits surprising stability to oxygen and water.
+
+## Ligand design
+
+We developed iminopyrrolidinate ligands as an answer to the low-temperature thermolysis that can occur in amidinates and guanidinates. This took a LOT of thermolysis, modeling, and grad-student-hours. It might be my favourite chemistry we've done. The key message is:
+
+- iminopyrrolidinates tend to raise precursor thermolysis temperature by about 200°C
+
+Barry, S. T. Amidinates, Guanidinates and Iminopyrrolidinates: Understanding Precursor Thermolysis to Design a Better Ligand. *Coord. Chem. Rev.* **2013**, *257*, 3192–3201. [10.1016/j.ccr.2013.03.015](https://doi.org/10.1016/j.ccr.2013.03.015)
+
+## Precursors for CVD and ALD
+
+In general, our group stays up at night worrying about five things: melting point, chemical reactivity, thermal stability, volatility, and self-limiting behaviour. We want to control these in all of our precursors. The key messages are:
+
+- thermal stability is key
+- "chemical reactivity" can mean both chemisorption as well as chemical potential of the surface moiety
+- designing precursors is not complicated, but it is difficult
+
+Koponen, S. E.; Gordon, P. G.; Barry, S. T. Principles of Precursor Design for Vapour Deposition Methods. *Polyhedron* **2016**, *108*, 59–66. [10.1016/j.poly.2015.08.024](https://doi.org/10.1016/j.poly.2015.08.024)
+
+## Funding
+
+Semiconductor Research Corporation (SRC) · Carleton University · Ontario Research Fund · C2MCI · Lam Research · NSERC

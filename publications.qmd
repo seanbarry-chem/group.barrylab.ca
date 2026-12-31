@@ -1,0 +1,33 @@
+---
+title: "Publications and patents"
+toc: true
+---
+
+::: {.callout-note}
+## Draft
+Only 2025 and 2026 are here so far. The rest of the list will be imported from the current site, with the corrections already found.
+:::
+
+## Books
+
+**B2.** Barry, S. T. Atomic Layer Processing: A free, interactive textbook for everyday use, **2026**. [atomiclayerprocessing.ca](https://atomiclayerprocessing.ca)
+
+**B1.** Barry, S. T. *Chemistry of Atomic Layer Deposition*; De Gruyter, **2021**. [Publisher's page](https://www.degruyter.com/document/isbn/9783110712537/html)
+
+## 2026
+
+**112.** An, K.; Lawford, K. G.; Gu, B.; Patil, A. H.; Rogers, A. D.; Barry, S. T.; Lee, H.-B.-R. Atomic Layer Deposition of Molybdenum Carbide and Substrate-dependent Reduction to Metallic Molybdenum. *J. Mater. Chem. C* **2026**, *14*, 10006–10019. [10.1039/D6TC00454G](https://doi.org/10.1039/D6TC00454G)
+
+**111.** Goodwin, E. R.; Barry, S. T. Surface Precursor Decomposition for Practical Applications. *Encycl. Interfacial Chem.* **2026**, *in press*. [10.1016/B978-0-443-27509-8.00007-3](https://doi.org/10.1016/B978-0-443-27509-8.00007-3)
+
+## 2025
+
+**110.** Bakiro, M. Y.; Lomax, J. T.; Nguyen, J.; Alonso, M. P.; Parsons, G. N.; Barry, S. T. Molecular Layer Deposition of an Aluminum Formate Metal−Organic Framework for Selective Carbon Dioxide Capture. *Chem. Mater.* **2025**, *37*, 9451–9459. [10.1021/acs.chemmater.5c02016](https://doi.org/10.1021/acs.chemmater.5c02016)
+
+**109.** Goodwin, E.; Bentley, J. N.; Bakiro, M.; Aloisio, M. D.; Lomax, J. T.; Singh, I.; Veinot, A. J.; Nezamzedah, A.; Ragogna, P. J.; Crudden, C. M.; Barry, S. T. Benzimidazolium Hydrogen Carbonate Salts – Investigation of Thermal Properties in the Context of Small Molecule Inhibitors. *J. Vac. Sci. Technol. A* **2025**, *43*, 062403. [10.1116/6.0004886](https://doi.org/10.1116/6.0004886)
+
+**108.** Goodwin, E.; Davies, M.; Bakiro, M.; Desroche, E.; Tumino, F.; Aloisio, M. D.; Crudden, C. M.; Ragogna, P. J.; Karttunen, M.; Barry, S. T. Atomic Layer Restructuring of Gold Surfaces by N-Heterocyclic Carbenes over Large Surface Areas. *ACS Nano* **2025**, *19*, 15617–15626. [10.1021/acsnano.4c17517](https://doi.org/10.1021/acsnano.4c17517)
+
+**107.** Meng, X.; Elam, J. W.; Barry, S. T. Editorial for Focus on Emerging Processes and Applications of Atomic and Molecular Layer Deposition. *Nanotechnology* **2025**, *36*, 090201. [10.1088/1361-6528/ad9d4b](https://doi.org/10.1088/1361-6528/ad9d4b)
+
+**P7.** Crudden, C. M.; Barry, S. T.; Goodwin, E. R.; Ragogna, P. J.; Lomax, J. T.; Hedberg, Y.; Yang, M. S.; Senanayake, W.; Auzeroll, J.; Laundry-Mottiar, L.; Suduwella, T. M. Carbene-Functionalized Composite Materials. US 12,409,473 B2, **2025**.

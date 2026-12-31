@@ -1,0 +1,14 @@
+---
+title: "Dexter Dimova"
+subtitle: "PhD candidate"
+---
+
+::: {.portrait}
+![](https://carleton.ca/barrylab/wp-content/uploads/dex-2-400-200x200.jpg){fig-alt="Dexter Dimova"}
+:::
+
+Dexter "**Sunny Boy**" Dimova (QEII scholar, PhD candidate, he/him) first joined the Barry Lab in 2020 for his BSc honours project, during which he synthesized [molybdenum(VI) complexes](https://doi.org/10.1116/6.0002254). After his co-op with the NRC, where he adapted nanocomposite materials with polymer coatings and boron nitride nanotubes, Dexter rejoined the Barry Lab for his MSc in 2023 and has fast-tracked into his PhD. He is now an [SRC](https://www.src.org/) researcher focusing on Group III (yttrium and scandium) complexes as potential ALD precursors.
+
+He is the gas manager for the Barry Lab.
+
+[DexterDimova@cmail.carleton.ca](mailto:DexterDimova@cmail.carleton.ca) · [ORCID](https://orcid.org/0000-0003-0182-3407)

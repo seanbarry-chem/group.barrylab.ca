@@ -1,0 +1,24 @@
+---
+title: "Peter Gordon"
+subtitle: "Facility Administrator, CU Nanofab"
+---
+
+::: {.portrait}
+![](https://carleton.ca/barrylab/wp-content/uploads/peter-400-200x200.jpg){fig-alt="Peter Gordon"}
+:::
+
+Peter "**Jorge**" Gordon (he/him)
+
+I am the Facility Administrator of the [CU Nanofab](https://carleton.ca/nanofab/). I run fee-for-service experiments and coordinate research with academic and industry partners. A key part of my role is ensuring that the Nanofab remains not only functional but regularly upgraded, giving our users a growing set of tools for fabrication and characterization.
+
+I am also the ALD tool manager for the Barry Lab.
+
+## Curriculum vitae
+
+- Nanofab Facility Administrator, Carleton University, 2016 – present
+- Post-doc, Carleton University and Precision Molecular Design Corporation, 2013 – 2016
+- PhD, Chemistry, Carleton University, 2013
+- MSc, Chemistry, NRC SIMS / Carleton University, 2008
+- BSc, Chemical Physics, University of Waterloo, 1999
+
+[peter_gordon@carleton.ca](mailto:peter_gordon@carleton.ca) · [ORCID](https://orcid.org/0000-0001-8124-6683)

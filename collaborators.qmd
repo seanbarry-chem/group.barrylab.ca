@@ -1,0 +1,83 @@
+---
+title: "Collaborators"
+---
+
+:::: {.cards .logos}
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/lam-1-200x200.png){fig-alt="Lam Research"}](https://www.lamresearch.com/)
+
+**[Lam Research](https://www.lamresearch.com/)**
+
+Industrial partner on transition metal precursors and small molecule inhibitors for area-selective ALD.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/C2MCI-200x200.png){fig-alt="C2MCI"}](https://www.carbon-2-metal-institute.queensu.ca/)
+
+**[C2MCI](https://www.carbon-2-metal-institute.queensu.ca/)**
+
+The Carbon to Metal Coating Institute, an international interdisciplinary institute funded by the New Frontiers in Research Fund – Transformation program.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/SRC-200x200.png){fig-alt="SRC"}](https://www.src.org/)
+
+**[SRC](https://www.src.org/)**
+
+The Semiconductor Research Corporation, a technology consortium linking companies, academia, and government agencies.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/helsinkiald-200x200.jpg){fig-alt="Helsinki ALD"}](https://www.helsinki.fi/en/researchgroups/helsinkiald)
+
+**[Helsinki ALD](https://www.helsinki.fi/en/researchgroups/helsinkiald)**
+
+University of Helsinki. Precursor and process development, mechanistic studies, and applications of ALD.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/devi-400-200x200.jpg){fig-alt="Group Devi"}](https://imc.ruhr-uni-bochum.de/)
+
+**[Group Devi](https://imc.ruhr-uni-bochum.de/)**
+
+A sister group to us: new precursors for ALD and CVD, with a focus on mechanistic studies.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/crudden-400-200x200.jpg){fig-alt="Crudden Group"}](https://www.cruddengroup.com/)
+
+**[Crudden Group](https://www.cruddengroup.com/)**
+
+Queen's University. Carbenes at metal surfaces, their thermal behaviour, and their use in ALD precursors and processes.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/pedersen-400-1-200x200.jpg){fig-alt="Pedersen Group"}](https://liu.se/en/research/pedersen-group)
+
+**[Pedersen Group](https://liu.se/en/research/pedersen-group)**
+
+Linköping University. ALD and CVD of semiconducting materials, including ultra-low oxygen III-V semiconductors.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/ragogna-200x200.jpg){fig-alt="Ragogna Group"}](https://publish.uwo.ca/~pragogna/)
+
+**[Ragogna Group](https://publish.uwo.ca/~pragogna/)**
+
+Western University. Main group chemistry, with a strong interest in phosphorus, polymers, and olives.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/parsons-200x200.png){fig-alt="Parsons Group"}](https://thinfilm.wordpress.ncsu.edu/)
+
+**[Parsons Group](https://thinfilm.wordpress.ncsu.edu/)**
+
+North Carolina State University. Chemical reactions on surfaces and thin film formation by ALD.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/bent-200x200.png){fig-alt="Bent Group"}](https://bentgroup.stanford.edu/)
+
+**[Bent Group](https://bentgroup.stanford.edu/)**
+
+Stanford University. Surface and interfacial chemistry for semiconductors, nanotechnology, and energy.
+:::
+::: {}
+[![](https://carleton.ca/barrylab/wp-content/uploads/T-Z-200x200.png){fig-alt="Tonner-Zech Group"}](https://www.chemie.uni-leipzig.de/wilhelm-ostwald-institut-fuer-physikalische-und-theoretische-chemie/arbeitskreis-tonner-zech)
+
+**[Tonner-Zech Group](https://www.chemie.uni-leipzig.de/wilhelm-ostwald-institut-fuer-physikalische-und-theoretische-chemie/arbeitskreis-tonner-zech)**
+
+Leipzig University. Computational modelling of surface chemistry.
+:::
+::::

@@ -1,0 +1,42 @@
+---
+title: "Seán Barry"
+subtitle: "Professor, #BarryLab; Director, CU Nanofab"
+---
+
+::: {.portrait}
+![](https://carleton.ca/barrylab/wp-content/uploads/headshot-200x200.png){fig-alt="Seán Barry"}
+:::
+
+(he/him)
+
+I am a chemistry professor who was trained in synthetic chemistry by [Darrin Richeson at the University of Ottawa](https://mysite.science.uottawa.ca/darrin/content/home) (PhD) and then spent several years working with [Roy Gordon at Harvard](https://faculty.chemistry.harvard.edu/gordon/home) (PDRA), where I became interested in ALD.
+
+My interests are in the thermal mechanisms of decomposition and surface reactivity. My research group commonly studies metal depositions but has looked at many different processes and precursors across the periodic table.
+
+## Books
+
+- [Atomic Layer Processing](https://atomiclayerprocessing.ca), a free, interactive textbook (2026)
+- [Chemistry of Atomic Layer Deposition](https://www.degruyter.com/document/isbn/9783110712537/html), De Gruyter (2021)
+
+## Curriculum vitae
+
+**Work**
+
+- [Carleton University, Department of Chemistry](https://carleton.ca/chemistry/): Chair, 2022 – present; Full Professor, 2016 – 2022; Associate Professor, 2007 – 2016; Assistant Professor, 2003 – 2007
+- [Linköping University, Inorganic Chemistry](https://www.ifm.liu.se/chemistry/inorganic-chemistry/): Visiting Professor (sabbatical), 2016 – 2017
+- [University of Helsinki, Laboratory of Inorganic Chemistry](https://www.helsinki.fi/en/researchgroups/helsinkiald): Visiting Professor (sabbatical), 2010 – 2011
+- Harvard University, Department of Chemistry and Chemical Biology: Visiting Scholar, 2002 – 2003
+- University of Ottawa, Department of Chemistry: Science Lecturer, 2000 – 2002
+
+**Post-docs**
+
+- Harvard University, Department of Chemistry and Chemical Biology, 1998 – 2000
+- Cornell University, Department of Materials Science and Engineering, 1997 – 1998
+- Université de Bourgogne, Institut de Chimie Moléculaire, 1996 – 1997
+
+**Education**
+
+- University of Ottawa, Department of Chemistry: PhD, Inorganic Chemistry, 1996
+- Queen's University at Kingston, Department of Chemistry: BSc (Honours, ssp), Chemistry, 1991
+
+[sean_barry@carleton.ca](mailto:sean_barry@carleton.ca) · [ORCID](https://orcid.org/0000-0001-5515-4734) · [Google Scholar](https://scholar.google.com/citations?user=tkP54bwAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/barrysean/)

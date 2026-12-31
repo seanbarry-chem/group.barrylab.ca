@@ -1,0 +1,14 @@
+---
+title: "Eleonore Donath"
+subtitle: "BSc candidate"
+---
+
+::: {.portrait}
+![](https://carleton.ca/barrylab/wp-content/uploads/eleonore-400-200x200.jpg){fig-alt="Eleonore Donath"}
+:::
+
+Eleonore "**Elli les Deux**" Donath (BSc [MITACS Globalink](https://www.mitacs.ca/our-programs/globalink-research-award/) student, she/her) comes from the group of [Ralf Tonner-Zech at Leipzig University](https://www.chemie.uni-leipzig.de/wilhelm-ostwald-institut-fuer-physikalische-und-theoretische-chemie/arbeitskreis-tonner-zech) in Germany. She is working on metal smoothing with [Eden](eden-goodwin.qmd), Victoria, and [Peter](peter-gordon.qmd) under the watchful eye of the [C2MCI](https://www.carbon-2-metal-institute.queensu.ca/).
+
+Her role is to bring a better sensibility of modeling (using DFT) to the #BarryLab while taking home experimental skills in SMI deposition and patience.
+
+[eleonoredonath@cunet.carleton.ca](mailto:eleonoredonath@cunet.carleton.ca)

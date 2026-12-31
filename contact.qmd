@@ -1,0 +1,17 @@
+---
+title: "Contact"
+---
+
+| | Location | Phone (613-520-2600) | Email |
+|---|---|---|---|
+| **Seán's office** | 203b Steacie (Chemistry main office) | | [sean_barry@carleton.ca](mailto:sean_barry@carleton.ca) |
+| **Peter's office** | 414 Steacie | ext. 7561 | [peter_gordon@carleton.ca](mailto:peter_gordon@carleton.ca) |
+| **Grad office** | 414 Steacie | ext. 3837 | |
+| **Synthesis lab** | 330 Steacie | ext. 3846 | |
+| **Deposition lab** ([CU Nanofab](https://carleton.ca/nanofab/)) | 5041B Minto | wet lab ext. 8318, clean room ext. 1066 | |
+
+## Shipping address
+
+118 Steacie Building\
+1125 Colonel By Drive\
+Ottawa, ON K1S 5B6

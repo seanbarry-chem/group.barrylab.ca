@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+
+website:
+  title: "The Barry Lab"
+  description: "Atomic layer deposition and precursor chemistry at Carleton University"
+  site-url: https://group.barrylab.ca
+  search: true
+  navbar:
+    background: "#000000"
+    foreground: "#FFFFFF"
+    left:
+      - text: Group
+        href: people/index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Collaborators
+        href: collaborators.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Contact
+        href: contact.qmd
+    right:
+      - text: barrylab.ca
+        href: https://barrylab.ca
+  page-footer:
+    center: "© 2026 The Barry Lab · [Department of Chemistry, Carleton University](https://carleton.ca/chemistry/)"
+
+format:
+  html:
+    theme: [cosmo, assets/theme.scss]
+    toc: false

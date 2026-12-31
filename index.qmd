@@ -1,0 +1,26 @@
+---
+title: "The Barry Lab"
+subtitle: "Atomic layer deposition at Carleton University"
+---
+
+![](https://carleton.ca/barrylab/wp-content/uploads/banner.png){fig-alt="Barry Lab banner"}
+
+We work in the field of atomic layer deposition (ALD), with key interests in the development of new ligands and precursor compounds.
+
+We study deposition processes from a mechanistic point of view and hope to bring fundamental chemical interpretation to gas and surface phase reactivity.
+
+::: {.keywords}
+Metal organic synthesis · Small molecule inhibitors · N-heterocyclic carbenes · Ligand and precursor design · Thermal characterization · Chemical vapour deposition (CVD) · Atomic layer deposition (ALD) · Work-life balance
+:::
+
+## Join us
+
+We are low-key looking for interesting and cool graduate students and fourth-year Honours students. [Get in touch](contact.qmd).
+
+::: {.welcome}
+We welcome everybody, except for those who do not welcome everybody.
+:::
+
+## Free ALD textbook
+
+[Atomic Layer Processing](https://atomiclayerprocessing.ca) is Seán's free, interactive textbook on the fundamentals of atomic layer processing.
