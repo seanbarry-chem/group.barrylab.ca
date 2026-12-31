@@ -4,7 +4,7 @@ subtitle: "PhD candidate"
 ---
 
 ::: {.portrait}
-![](https://carleton.ca/barrylab/wp-content/uploads/marshall-400-200x200.jpg){fig-alt="Marshall Atherton"}
+![](../images/marshall.jpg){fig-alt="Marshall Atherton"}
 :::
 
 Marshall "**Tombits**" Atherton (PhD candidate, he/him) is working with [Lam Research](https://www.lamresearch.com/). His primary focus is researching small molecule inhibitors (SMIs) for area-selective ALD. Additionally, he is involved in research on transition metal precursor chemistry.

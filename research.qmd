@@ -14,7 +14,7 @@ The standard mechanistic steps in metal-organic chemistry can illuminate thermal
 
 ## Group 11 compounds
 
-![](https://carleton.ca/barrylab/wp-content/uploads/P2-240x209.png){.float-end .ms-3 fig-alt="Structure of a group 11 precursor"}
+![](images/P2.png){.float-end .ms-3 fig-alt="Structure of a group 11 precursor"}
 
 We have been interested in group 11 metals for several years, and have contributed to precursor and process design for copper and gold metal ALD solutions.
 

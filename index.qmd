@@ -3,7 +3,7 @@ title: "The Barry Lab"
 subtitle: "Atomic layer deposition at Carleton University"
 ---
 
-![](https://carleton.ca/barrylab/wp-content/uploads/banner.png){fig-alt="Barry Lab banner"}
+![](images/banner.png){fig-alt="Barry Lab banner"}
 
 We work in the field of atomic layer deposition (ALD), with key interests in the development of new ligands and precursor compounds.
 

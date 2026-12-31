@@ -4,7 +4,7 @@ subtitle: "PhD candidate"
 ---
 
 ::: {.portrait}
-![](https://carleton.ca/barrylab/wp-content/uploads/eden2-400-200x200.jpg){fig-alt="Eden Goodwin"}
+![](../images/eden2.jpg){fig-alt="Eden Goodwin"}
 :::
 
 Eden "**The Bean**" Goodwin (*NSERC PGS-D scholar*, they/them or she/her) is a PhD student studying vapour phase etch, deposition, and surface modification techniques through in-situ quartz crystal microbalance (QCM) measurements. She is the office manager for the Barry Lab.

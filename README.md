@@ -7,8 +7,6 @@ Source for **https://group.barrylab.ca**, built with [Quarto](https://quarto.org
 
 ## Before launch
 
-- [ ] Copy the images into this repo. They currently load from carleton.ca and will break if that site goes away.
-- [ ] Import the full publications list, with corrections.
 - [ ] Settings → Pages: source "GitHub Actions", custom domain `group.barrylab.ca`.
 - [ ] Then, at the registrar, add `CNAME` record `group` → `seanbarry-chem.github.io`.
 - [ ] Turn on Enforce HTTPS once the certificate is issued.

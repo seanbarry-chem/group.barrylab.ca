@@ -2,20 +2,20 @@
 title: "Group"
 ---
 
-![Group picnic, Summer 2026 (Maram is taking the photo)](https://carleton.ca/barrylab/wp-content/uploads/group_S2026-scaled.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
+![Group picnic, Summer 2026 (Maram is taking the photo)](../images/group_S2026.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
 
 ## Administration
 
 :::: {.cards}
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/headshot-200x200.png){fig-alt="Seán Barry"}](sean-barry.qmd)
+[![](../images/headshot.jpg){fig-alt="Seán Barry"}](sean-barry.qmd)
 
 **[Seán Barry](sean-barry.qmd)**
 
 Professor, #BarryLab; Director, CU Nanofab
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/peter-400-200x200.jpg){fig-alt="Peter Gordon"}](peter-gordon.qmd)
+[![](../images/peter.jpg){fig-alt="Peter Gordon"}](peter-gordon.qmd)
 
 **[Peter Gordon](peter-gordon.qmd)**
 
@@ -27,14 +27,14 @@ Facility Administrator, CU Nanofab
 
 :::: {.cards}
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/sanne-400-200x200.jpg){fig-alt="Sanne Deijkers"}](sanne-deijkers.qmd)
+[![](../images/sanne.jpg){fig-alt="Sanne Deijkers"}](sanne-deijkers.qmd)
 
 **[Sanne Deijkers](sanne-deijkers.qmd)**
 
 Post-doctoral research associate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/Seungjin-400-200x200.jpg){fig-alt="Seungjin Song"}](seungjin-song.qmd)
+[![](../images/Seungjin.jpg){fig-alt="Seungjin Song"}](seungjin-song.qmd)
 
 **[Seungjin Song](seungjin-song.qmd)**
 
@@ -46,35 +46,35 @@ Post-doctoral research associate
 
 :::: {.cards}
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/maram2-400-200x200.jpg){fig-alt="Maram Bakiro"}](maram-bakiro.qmd)
+[![](../images/maram2.jpg){fig-alt="Maram Bakiro"}](maram-bakiro.qmd)
 
 **[Maram Bakiro](maram-bakiro.qmd)**
 
 PhD candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/molly-400-1-200x200.jpg){fig-alt="Molly Alderman"}](molly-alderman.qmd)
+[![](../images/molly.jpg){fig-alt="Molly Alderman"}](molly-alderman.qmd)
 
 **[Molly Alderman](molly-alderman.qmd)**
 
 PhD candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/marshall-400-200x200.jpg){fig-alt="Marshall Atherton"}](marshall-atherton.qmd)
+[![](../images/marshall.jpg){fig-alt="Marshall Atherton"}](marshall-atherton.qmd)
 
 **[Marshall Atherton](marshall-atherton.qmd)**
 
 PhD candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/dex-2-400-200x200.jpg){fig-alt="Dexter Dimova"}](dexter-dimova.qmd)
+[![](../images/dex-2.jpg){fig-alt="Dexter Dimova"}](dexter-dimova.qmd)
 
 **[Dexter Dimova](dexter-dimova.qmd)**
 
 PhD candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/eden2-400-200x200.jpg){fig-alt="Eden Goodwin"}](eden-goodwin.qmd)
+[![](../images/eden2.jpg){fig-alt="Eden Goodwin"}](eden-goodwin.qmd)
 
 **[Eden Goodwin](eden-goodwin.qmd)**
 
@@ -86,21 +86,21 @@ PhD candidate
 
 :::: {.cards}
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/eleonore-400-200x200.jpg){fig-alt="Eleonore Donath"}](eleonore-donath.qmd)
+[![](../images/eleonore.jpg){fig-alt="Eleonore Donath"}](eleonore-donath.qmd)
 
 **[Eleonore Donath](eleonore-donath.qmd)**
 
 BSc candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/tanner-400-200x200.jpg){fig-alt="Tanner Federico"}](tanner-federico.qmd)
+[![](../images/tanner.jpg){fig-alt="Tanner Federico"}](tanner-federico.qmd)
 
 **[Tanner Federico](tanner-federico.qmd)**
 
 BSc candidate
 :::
 ::: {}
-[![](https://carleton.ca/barrylab/wp-content/uploads/derek-400-200x200.jpg){fig-alt="Derek Reid"}](derek-reid.qmd)
+[![](../images/derek.jpg){fig-alt="Derek Reid"}](derek-reid.qmd)
 
 **[Derek Reid](derek-reid.qmd)**
 
