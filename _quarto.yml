@@ -19,7 +19,7 @@ website:
     foreground: "#FFFFFF"
     left:
       - text: Group
-        href: people/index.qmd
+        href: index.qmd
       - text: Research
         href: research.qmd
       - text: Publications

@@ -1,17 +1,124 @@
 ---
-title: "The Barry Lab"
-subtitle: "Atomic layer deposition at Carleton University"
+title: "The group"
 ---
 
-![](assets/brand/logo-light.svg){.home-logo fig-alt="Barry Lab logo"}
+![Group picnic, Summer 2026 (Maram is taking the photo)](images/group_S2026.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
 
-We work in the field of atomic layer deposition (ALD), with key interests in the development of new ligands and precursor compounds.
+## News
 
-We study deposition processes from a mechanistic point of view and hope to bring fundamental chemical interpretation to gas and surface phase reactivity.
+- **2026** · Our paper on [atomic layer deposition of molybdenum carbide](https://doi.org/10.1039/D6TC00454G) is out in *J. Mater. Chem. C*.
+- **2026** · Seán's free, interactive textbook, [Atomic Layer Processing](https://atomiclayerprocessing.ca), is online.
+- **2025** · [Maram](people/maram-bakiro.qmd) is first author on [an aluminum formate MOF, grown by molecular layer deposition, for selective CO~2~ capture](https://doi.org/10.1021/acs.chemmater.5c02016) in *Chem. Mater.*
+- **2025** · [Eden](people/eden-goodwin.qmd) is first author on [restructuring gold surfaces with N-heterocyclic carbenes](https://doi.org/10.1021/acsnano.4c17517) in *ACS Nano*.
+- **2025** · Our work with the Crudden and Ragogna groups on carbene-functionalized composite materials received US patent 12,409,473.
 
-::: {.keywords}
-Metal organic synthesis · Small molecule inhibitors · N-heterocyclic carbenes · Ligand and precursor design · Thermal characterization · Chemical vapour deposition (CVD) · Atomic layer deposition (ALD) · Work-life balance
+See [all publications and patents](publications.qmd).
+
+## People {#people}
+
+### Administration
+
+:::: {.cards}
+::: {}
+[![](images/headshot.jpg){fig-alt="Seán Barry"}](people/sean-barry.qmd)
+
+**[Seán Barry](people/sean-barry.qmd)**
+
+Professor, #BarryLab; Director, CU Nanofab
 :::
+::: {}
+[![](images/peter.jpg){fig-alt="Peter Gordon"}](people/peter-gordon.qmd)
+
+**[Peter Gordon](people/peter-gordon.qmd)**
+
+Facility Administrator, CU Nanofab
+:::
+::::
+
+### Post-doctoral research associates
+
+:::: {.cards}
+::: {}
+[![](images/sanne.jpg){fig-alt="Sanne Deijkers"}](people/sanne-deijkers.qmd)
+
+**[Sanne Deijkers](people/sanne-deijkers.qmd)**
+
+Post-doctoral research associate
+:::
+::: {}
+[![](images/Seungjin.jpg){fig-alt="Seungjin Song"}](people/seungjin-song.qmd)
+
+**[Seungjin Song](people/seungjin-song.qmd)**
+
+Post-doctoral research associate
+:::
+::::
+
+### Graduate students
+
+:::: {.cards}
+::: {}
+[![](images/maram2.jpg){fig-alt="Maram Bakiro"}](people/maram-bakiro.qmd)
+
+**[Maram Bakiro](people/maram-bakiro.qmd)**
+
+PhD candidate
+:::
+::: {}
+[![](images/molly.jpg){fig-alt="Molly Alderman"}](people/molly-alderman.qmd)
+
+**[Molly Alderman](people/molly-alderman.qmd)**
+
+PhD candidate
+:::
+::: {}
+[![](images/marshall.jpg){fig-alt="Marshall Atherton"}](people/marshall-atherton.qmd)
+
+**[Marshall Atherton](people/marshall-atherton.qmd)**
+
+PhD candidate
+:::
+::: {}
+[![](images/dex-2.jpg){fig-alt="Dexter Dimova"}](people/dexter-dimova.qmd)
+
+**[Dexter Dimova](people/dexter-dimova.qmd)**
+
+PhD candidate
+:::
+::: {}
+[![](images/eden2.jpg){fig-alt="Eden Goodwin"}](people/eden-goodwin.qmd)
+
+**[Eden Goodwin](people/eden-goodwin.qmd)**
+
+PhD candidate
+:::
+::::
+
+### Undergraduate students
+
+:::: {.cards}
+::: {}
+[![](images/eleonore.jpg){fig-alt="Eleonore Donath"}](people/eleonore-donath.qmd)
+
+**[Eleonore Donath](people/eleonore-donath.qmd)**
+
+BSc candidate
+:::
+::: {}
+[![](images/tanner.jpg){fig-alt="Tanner Federico"}](people/tanner-federico.qmd)
+
+**[Tanner Federico](people/tanner-federico.qmd)**
+
+BSc candidate
+:::
+::: {}
+[![](images/derek.jpg){fig-alt="Derek Reid"}](people/derek-reid.qmd)
+
+**[Derek Reid](people/derek-reid.qmd)**
+
+BSc candidate
+:::
+::::
 
 ## Join us
 
@@ -20,7 +127,3 @@ We are low-key looking for interesting and cool graduate students and fourth-yea
 ::: {.welcome}
 We welcome everybody, except for those who do not welcome everybody.
 :::
-
-## Free ALD textbook
-
-[Atomic Layer Processing](https://atomiclayerprocessing.ca) is Seán's free, interactive textbook on the fundamentals of atomic layer processing.
