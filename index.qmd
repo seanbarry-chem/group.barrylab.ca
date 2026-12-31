@@ -99,13 +99,6 @@ PhD candidate
 
 :::: {.cards}
 ::: {}
-[![](images/eleonore.jpg){fig-alt="Eleonore Donath"}](people/eleonore-donath.qmd)
-
-**[Eleonore Donath](people/eleonore-donath.qmd)**
-
-BSc candidate
-:::
-::: {}
 [![](images/tanner.jpg){fig-alt="Tanner Federico"}](people/tanner-federico.qmd)
 
 **[Tanner Federico](people/tanner-federico.qmd)**
