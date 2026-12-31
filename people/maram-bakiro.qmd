@@ -7,7 +7,7 @@ subtitle: "Post-doctoral research associate"
 ![](../images/maram2.jpg){fig-alt="Maram Bakiro"}
 :::
 
-Dr. Maram "**Murm**" Bakiro (she/her) holds an MSc from the United Arab Emirates University and joined the Barry Lab in the Fall of 2022. She is the pump manager for the Barry Lab.
+Dr. Maram "**Murm**" Bakiro (she/her) holds an MSc from the United Arab Emirates University and a PhD from the Barry Lab at Carleton University. She joined the lab in the Fall of 2022 and is its pump manager.
 
 Her research is primarily focused on the molecular layer deposition (MLD) of hybrid materials and she is also a member of the micro team at the [C2MCI](https://www.carbon-2-metal-institute.queensu.ca/), focusing on area-selective deposition (ASD) of carbenes on metal surfaces. This work is part of a collaborative effort with the [Crudden Research Lab at Queen's University](https://www.cruddengroup.com/) and the [Ragogna Research Group at Western University](https://publish.uwo.ca/~pragogna/).
 
