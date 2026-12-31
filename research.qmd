@@ -6,7 +6,7 @@ We develop precursors and processes for atomic layer deposition (ALD), and we we
 
 ## Mechanism
 
-The surface chemistry of ALD can be described as a list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We commonly use this framework [to discuss mechanism] (https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and it helps us to work out how precursors behave.
+The surface chemistry of ALD can be described as a list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We commonly use this framework [to discuss mechanism](https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and it helps us to work out how precursors behave.
 
 For example, volatile molybdenum(VI) imides generally start thermolysis when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step and - in this example - raised thermal stability by 21 to 38 °C.
 
@@ -30,4 +30,4 @@ Our overall understanding of mechanism informs this deposition work. Each decomp
 
 ## Funding
 
- · C2MCI · Lam Research · NSERC · 
+C2MCI · Lam Research · NSERC
