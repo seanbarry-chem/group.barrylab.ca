@@ -8,11 +8,11 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 **B2.** Barry, S. T. Atomic Layer Processing: A free, interactive textbook for everyday use, **2026** URL: [atomiclayerprocessing.ca](https://atomiclayerprocessing.ca/)
 
-**P10.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes. *Patent Application* **2026**. No.: [US 19/690,954](https://patents.google.com/patent/US20260305196A1/en). Same family as P8.
+**P8.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes. *Patent Application* **2026**. No.: [US 19/690,954](https://patents.google.com/patent/US20260305196A1/en). Same family as P6.
 
-**P9.** Crudden, C. M.; Barry, S. T.; Ragogna, P. J.; Singh, I.; Veinot, A. J.; Goodwin, E. R.; Gordon, P. G.; Zhang, T.; McBreen, P.; Lomax, J. T. Method of Selective Deposition of Small Molecules on Metal Surfaces. *Patent* **2026**. No.: [US 12,734,548](https://patents.google.com/patent/US12734548B2/en)
+**P7.** Crudden, C. M.; Barry, S. T.; Ragogna, P. J.; Singh, I.; Veinot, A. J.; Goodwin, E. R.; Gordon, P. G.; Zhang, T.; McBreen, P.; Lomax, J. T. Method of Selective Deposition of Small Molecules on Metal Surfaces. *Patent* **2026**. No.: [US 12,734,548](https://patents.google.com/patent/US12734548B2/en)
 
-**P8.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes, reactants and deposition assemblies. *Patent* **2026**. No.: [US 12,677,607](https://patents.google.com/patent/US12677607B2/en)
+**P6.** Barry, S. T.; Bačić, G.; Dezelah, C.; Blanquart, T.; Vervuurt, R. H. J.; Gordon, P. G. Vapor deposition processes, reactants and deposition assemblies. *Patent* **2026**. No.: [US 12,677,607](https://patents.google.com/patent/US12677607B2/en)
 
 **112.** An, K.; Lawford, K. G.; Gu, B.; Patil, A. H.; Rogers, A. D.; Barry, S. T.; Lee, H.-B.-R. Atomic Layer Deposition of Molybdenum Carbide and Substrate-dependent Reduction to Metallic Molybdenum. *J. Mater. Chem. C* **2026**, *14*,10006–10019. DOI: [10.1039/D6TC00454G](https://doi.org/10.1039/D6TC00454G)
 
@@ -22,7 +22,7 @@ Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54
 
 **110.** Bakiro, M. Y.; Lomax, J. T.; Nguyen, J.; Alonso, M. P.; Parsons, G. N.; Barry, S. T. Molecular Layer Deposition of an Aluminum Formate Metal−Organic Framework for Selective Carbon Dioxide Capture. *Chem. Mater.* **2025**, *37*, 9451–9459. DOI: [10.1021/acs.chemmater.5c02016](https://doi.org/10.1021/acs.chemmater.5c02016)
 
-**P7.** Crudden, C. M.; Barry, S. T.; Goodwin, E. R.; Ragogna, P. J.; Lomax, J. T.; Hedberg, Y.; Yang, M. S.; Senanayake, W.; Mauzeroll, J.; Laundry-Mottiar, L.; Suduwella, T. M. Carbene-Functionalized Composite Materials. *Patent* **2025**. No.: [US 12,409,473](https://patents.google.com/patent/US12409473B2/en)
+**P5.** Crudden, C. M.; Barry, S. T.; Goodwin, E. R.; Ragogna, P. J.; Lomax, J. T.; Hedberg, Y.; Yang, M. S.; Senanayake, W.; Mauzeroll, J.; Laundry-Mottiar, L.; Suduwella, T. M. Carbene-Functionalized Composite Materials. *Patent* **2025**. No.: [US 12,409,473](https://patents.google.com/patent/US12409473B2/en)
 
 **109.** Goodwin, E.; Bentley, J. N.; Bakiro, M.; Aloisio, M. D.; Lomax, J. T.; Singh, I.; Veinot, A. J.; Nezamzedah, A.; Ragogna, P. J.; Crudden, C. M.; Barry, S. T. Benzimidazolium Hydrogen Carbonate Salts – Investigation of Thermal Properties in the Context of Small Molecule Inhibitors. *J. Vac. Sci. Technol. A* **2025**, *43*, 062403*.* DOI: [10.1116/6.0004886](https://doi.org/10.1116/6.0004886) Preprint DOI: [10.26434/chemrxiv-2025-d12p7](https://doi.org/10.26434/chemrxiv-2025-d12p7)
 
@@ -68,8 +68,6 @@ Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kess
 
 **92.** Veinot, A. J.; Griffiths, M. B. E.; Singh, I.; Zurakowski, J. A.; Lummis, P. A.; Barry, S. T.; Crudden, C. M. Evaluating the thermal behaviour of benzimidazolylidene sources for thin-film applications. *Mater. Adv.* **2022**, *3*, 6446-6450. DOI: [10.1039/D2MA00413E](https://doi.org/10.1039/D2MA00413E)
 
-**P6.** Barry, S. T.; Wasslen, Y. A. M.; Rahtu, A. H. ALD of metal-containing films using cyclopentadienyl compounds. *Patent Application* **2022**. No.: [US 17/448,787](https://patents.google.com/patent/US20220178027A1/en). Same family as P2.
-
 **91.** (Invited) Barry, S. T.; Gordon, P. G.; Vandalon, V. Common Precursors and Surface Mechanisms for Atomic Layer Deposition. *Comprehensive Organometallic Chemistry IV* **2022**, *14*, 534-552. DOI: [10.1016/B978-0-12-820206-7.00117-7](https://doi.org/10.1016/B978-0-12-820206-7.00117-7)
 
 **90.** Land, M. A.; Bačić, G.; Robertson, K. N.; Barry, S. T. Thermal Stability and Decomposition Pathways in Volatile Molybdenum(VI) Bis-Imides. *Inorg. Chem.* **2022**, *61*, 4980–4994. DOI: [10.1021/acs.inorgchem.1c03817](https://pubs.acs.org/doi/10.1021/acs.inorgchem.1c03817) Preprint DOI: [10.26434/chemrxiv-2021-pgfm8](https://doi.org/10.26434/chemrxiv-2021-pgfm8)
@@ -96,7 +94,7 @@ Samii, R.; Fransson, A.; Zanders, D.; Varga, A.; Barry, S. T.; Ojamäe, L.; Kess
 
 ## 2016 – 2020
 
-**P5.** Adermann, T.; Loeffler, D.; Limburg, C.; Abels, F.; Wilmer, H.; Gill, M. A.; Griffiths, M. B. E.; Barry, S. T. Process for the Generation of Thin Inorganic Films. *Patent* **2020**. No.: [US 10,801,105](https://patents.google.com/patent/US10801105B2/en)
+**P4.** Adermann, T.; Loeffler, D.; Limburg, C.; Abels, F.; Wilmer, H.; Gill, M. A.; Griffiths, M. B. E.; Barry, S. T. Process for the Generation of Thin Inorganic Films. *Patent* **2020**. No.: [US 10,801,105](https://patents.google.com/patent/US10801105B2/en)
 
 **81.** Popov, G.; Bačić, G.; Mattinen, M.; Manner, M.; Lindström, H.; Seppänen, H.; Suihkonen, S.; Vehkamäki, M.; Kemell, M.; Jalkanen, P.; Mizohata, K.; Räisänen, J.; Leskelä, M.; Koivula, H. M.; Barry, S. T.; Ritala, M. Atomic Layer Deposition of PbS Thin Films at Low Temperatures. *Chem. Mater.* **2020**, *32*, 8216–8228. DOI: [10.1021/acs.chemmater.0c01887](https://doi.org/10.1021/acs.chemmater.0c01887)
 
@@ -141,8 +139,6 @@ Rouf, P.; O’Brien, N. J.; Buttera, S. C.; Barry, S. T.; Pedersen, H. Depositio
 **62.** Buttera, S. C.; Rönnby, K.; Pedersen, H.; Ojamäe, L.; Barry, S. T. Thermal study of an indium trisguanidinate as a possible indium nitride precursor. *J. Vac. Sci. Technol. A* **2018**, *36*, 01A101. DOI: [10.1116/1.5002634](https://doi.org/10.1116/1.5002634)
 
 **61.** Coyle, J. P.; Sirianni, E. R.; Korobkov, I.; Yap, G. P. A.; Dey, G.; Barry, S. T. Study of Monomeric Copper Complexes Supported by N-Heterocyclic and Acyclic Diamino Carbenes. *Organometallics* **2017**, *36*, 2800–2810. DOI: [10.1021/acs.organomet.7b00292](https://pubs.acs.org/doi/abs/10.1021/acs.organomet.7b00292)
-
-**P4.** Barry, S. T.; Coyle, J. P.; Clark, T. J.; Hastie, J. J. M. Group 11 Mono-Metallic Precursor Compounds and Use Thereof in Metal Deposition. *Patent Application* **2017**. No.: [US 15/274,997](https://patents.google.com/patent/US20170073361A1/en). Same family as P3.
 
 **60.** Guay, J.-M.; CalaLesina, A.; Gordon, P. G.; Baxter, J.; Barry, S. T.; Ramunno, L.; Berini, P.; Weck, A. Plasmonic Coloring of Noble Metals Rendered by Picosecond Laser Exposure. *Proc. of SPIE* **2017**, 10094. DOI: [10.1117/12.2252302](https://doi.org/10.1117/12.2252302)
 
