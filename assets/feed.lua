@@ -1,6 +1,6 @@
 -- Turns a {.feed} block of {.post} blocks into the home page news feed.
 -- Each post takes name, date, photo and page; without a photo it shows the Barry Lab icon.
--- The newest posts show, and the rest fold under "Older news". Pinned posts always show.
+-- Only the newest posts show. Older ones stay in index.qmd but are left off the page. Pinned posts always show.
 local SHOWN = 5
 
 local function esc(s)
@@ -24,19 +24,15 @@ end
 
 function Div(d)
   if not d.classes:includes("feed") then return nil end
-  local top, older, n = pandoc.Blocks{}, pandoc.Blocks{}, 0
+  local top, n = pandoc.Blocks{}, 0
   for _, b in ipairs(d.content) do
     if b.t == "Div" and b.classes:includes("post") then
-      if not b.classes:includes("pinned") then n = n + 1 end
-      if n > SHOWN and not b.classes:includes("pinned") then older:extend(post(b)) else top:extend(post(b)) end
+      local pinned = b.classes:includes("pinned")
+      if not pinned then n = n + 1 end
+      if pinned or n <= SHOWN then top:extend(post(b)) end
     else
       top:insert(b)
     end
-  end
-  if #older > 0 then
-    top:insert(pandoc.RawBlock("html", '<details class="older"><summary>Older news</summary>'))
-    top:extend(older)
-    top:insert(pandoc.RawBlock("html", "</details>"))
   end
   d.content = top
   return d

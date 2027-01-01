@@ -27,7 +27,7 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 
 **Formatting:** `**bold**`, `*italic*`, `[link text](https://address)`, `CO~2~` for a subscript, `10^2^` for a superscript, `##` for a heading. Leave the lines between the `---` marks at the top, and any lines of colons (`:::`), as they are, except when you add a news post.
 
-**Add a news post:** on the home page, copy a whole post (from `::: {.post ...}` to its closing `:::`), paste it above the newest one and change it. Put the person's `name`, `photo` and `page` in the first line, or leave those out to post as Barry Lab with the icon. Lines starting with `>` make the link preview. Only the five newest posts show; older ones move under "Older news" by themselves. A post marked `.pinned` stays at the top.
+**Add a news post:** on the home page, copy a whole post (from `::: {.post ...}` to its closing `:::`), paste it above the newest one and change it. Put the person's `name`, `photo` and `page` in the first line, or leave those out to post as Barry Lab with the icon. Lines starting with `>` make the link preview. Only the five newest posts show; older ones drop off the page by themselves but stay in the file. A post marked `.pinned` stays at the top.
 
 **Add a photo:** [upload it to `images/`](https://github.com/seanbarry-chem/group.barrylab.ca/upload/main/images), then use its file name in the page.
 
