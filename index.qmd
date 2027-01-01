@@ -28,8 +28,8 @@ Our patent application with [ASM Microchemistry](https://www.helsinki.fi/en/inno
 > US patent application 19/690,954
 :::
 
-::: {.post date="April 2026"}
-Our paper on atomic layer deposition of molybdenum carbide is out.
+::: {.post name="Kieran Lawford" photo="images/kieran.jpg" date="April 2026"}
+Kieran's paper on atomic layer deposition of molybdenum carbide is out.
 
 > [Atomic Layer Deposition of Molybdenum Carbide and Substrate-dependent Reduction to Metallic Molybdenum](https://doi.org/10.1039/D6TC00454G)
 >
