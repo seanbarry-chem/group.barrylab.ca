@@ -21,7 +21,7 @@ Barry Lab Christmas party at [Absinthe](https://www.absinthecafe.ca/).
 :::
 
 ::: {.post name="Peter Gordon" photo="images/peter.jpg" page="people/peter-gordon.html" date="October 1, 2026"}
-Our patent application with [ASM Microchemistry](https://www.helsinki.fi/en/innovations-and-cooperation/business-collaboration-and-partnership/what-our-partners-say/microchips-future-smart-devices) in Finland is published.
+Our patent application with [ASM Microchemistry](https://www.asm.com/) in Finland is published.
 
 > [Vapor deposition processes](https://patents.google.com/patent/US20260305196A1/en)
 >
