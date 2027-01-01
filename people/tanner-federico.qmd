@@ -7,6 +7,6 @@ subtitle: "BSc candidate"
 ![](../images/tanner.jpg){fig-alt="Tanner Federico"}
 :::
 
-Tanner "**TBD**" Federico (4908 student, he/him) will be joining the #BarryLab to work on molecular layer deposition and contact angle measurements under [Sanne's](sanne-deijkers.qmd) guidance.
+Tanner "**BooBoo**" Federico (4908 student, he/him) will be joining the #BarryLab to work on molecular layer deposition and contact angle measurements under [Sanne's](sanne-deijkers.qmd) guidance.
 
 [TannerFederico@cmail.carleton.ca](mailto:TannerFederico@cmail.carleton.ca)
