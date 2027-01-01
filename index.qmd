@@ -1,5 +1,5 @@
 ---
-title: "The group"
+title: "Barry Lab news"
 ---
 
 ## News
@@ -72,94 +72,10 @@ Our work with the Crudden and Ragogna groups on carbene-functionalized composite
 
 See [all publications and patents](publications.qmd).
 
-## People {#people}
-
-### Administration
-
-:::: {.cards}
-::: {}
-[![](images/headshot.jpg){fig-alt="Seán Barry"}](people/sean-barry.qmd)
-
-**[Seán Barry](people/sean-barry.qmd)**
-
-Professor, #BarryLab; Director, CU Nanofab
-:::
-::: {}
-[![](images/peter.jpg){fig-alt="Peter Gordon"}](people/peter-gordon.qmd)
-
-**[Peter Gordon](people/peter-gordon.qmd)**
-
-Facility Administrator, CU Nanofab
-:::
-::::
-
-### Post-doctoral research associates
-
-:::: {.cards}
-::: {}
-[![](images/maram2.jpg){fig-alt="Maram Bakiro"}](people/maram-bakiro.qmd)
-
-**[Maram Bakiro](people/maram-bakiro.qmd)**
-
-Post-doctoral research associate
-:::
-::: {}
-[![](images/sanne.jpg){fig-alt="Sanne Deijkers"}](people/sanne-deijkers.qmd)
-
-**[Sanne Deijkers](people/sanne-deijkers.qmd)**
-
-Post-doctoral research associate
-:::
-::: {}
-[![](images/Seungjin.jpg){fig-alt="Seungjin Song"}](people/seungjin-song.qmd)
-
-**[Seungjin Song](people/seungjin-song.qmd)**
-
-Post-doctoral research associate
-:::
-::::
-
-### Graduate students
-
-:::: {.cards}
-::: {}
-[![](images/molly.jpg){fig-alt="Molly Alderman"}](people/molly-alderman.qmd)
-
-**[Molly Alderman](people/molly-alderman.qmd)**
-
-PhD candidate
-:::
-::: {}
-[![](images/marshall.jpg){fig-alt="Marshall Atherton"}](people/marshall-atherton.qmd)
-
-**[Marshall Atherton](people/marshall-atherton.qmd)**
-
-PhD candidate
-:::
-::: {}
-[![](images/dex-2.jpg){fig-alt="Dexter Dimova"}](people/dexter-dimova.qmd)
-
-**[Dexter Dimova](people/dexter-dimova.qmd)**
-
-PhD candidate
-:::
-::::
-
-### Undergraduate students
-
-:::: {.cards}
-::: {}
-[![](images/tanner.jpg){fig-alt="Tanner Federico"}](people/tanner-federico.qmd)
-
-**[Tanner Federico](people/tanner-federico.qmd)**
-
-BSc candidate
-:::
-::: {}
-[![](images/derek.jpg){fig-alt="Derek Reid"}](people/derek-reid.qmd)
-
-**[Derek Reid](people/derek-reid.qmd)**
-
-BSc candidate
-:::
-::::
+```{=html}
+<script>
+/* The people list used to be on this page, so send old links such as /#people on to it */
+if (/^#(people|administration|post-doctoral-research-associates|graduate-students|undergraduate-students)$/.test(location.hash))
+  location.replace("people.html" + (location.hash === "#people" ? "" : location.hash));
+</script>
+```

@@ -6,7 +6,8 @@ Source for **https://group.barrylab.ca**, built with [Quarto](https://quarto.org
 
 Click a page, change the text, then press **Commit changes** (keep "Commit directly to the main branch"). The live site updates in a minute or two.
 
-- [News and people list (home page)](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/index.qmd)
+- [News (home page)](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/index.qmd)
+- [People list](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people.qmd)
 - [Research](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/research.qmd)
 - [Publications](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/publications.qmd)
 - [Collaborators](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/collaborators.qmd)
@@ -35,7 +36,7 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 
 ## Notes
 
-- One `.qmd` file per page; people are in `people/`. To add someone, copy a person's file and add a card to `index.qmd`. News posts are in `index.qmd` too, and `assets/feed.lua` lays them out.
+- One `.qmd` file per page; people are in `people/`. To add someone, copy a person's file and add a card to `people.qmd`. News posts are in `index.qmd`, and `assets/feed.lua` lays them out.
 - Preview locally with `quarto preview`. Stage drafts for review in [web-lab](https://github.com/seanbarry-chem/web-lab).
 
 - The logo, wordmark and icon in `assets/brand/` are shared by every barrylab.ca site. Use them unchanged.
