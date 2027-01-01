@@ -64,3 +64,11 @@ tbody tr:nth-child(odd){background:var(--grey-10)}
   .post .face{width:44px;height:44px}
   #news>h2,#news .feed+p{padding-inline:16px}
 }
+
+/* The same box for a single post on another page */
+.bl-text .box{border:1px solid var(--grey-30)}
+.box .post:first-child{border-top:0}
+
+/* Page titles are there for screen readers and search engines only (Sean's request) */
+.unseen{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bl-text>.unseen+*{margin-top:0!important}

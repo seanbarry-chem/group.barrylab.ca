@@ -7,7 +7,7 @@ subtitle: "Professor, #BarryLab; Director, CU Nanofab"
 ![](../images/headshot.jpg){fig-alt="Seán Barry"}
 :::
 
-(he/him)
+Seán Barry (he/him)
 
 I am a chemistry professor who was trained in synthetic chemistry by [Darrin Richeson at the University of Ottawa](https://mysite.science.uottawa.ca/darrin/content/home) (PhD) and then spent several years working with [Roy Gordon at Harvard](https://faculty.chemistry.harvard.edu/gordon/home) (PDRA), where I became interested in ALD.
 
