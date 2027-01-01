@@ -6,10 +6,6 @@ title: "The group"
 
 :::: {.feed}
 
-::: {.post .pinned date="Summer 2026"}
-![Group picnic, Summer 2026 (Maram is taking the photo)](images/group_S2026.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
-:::
-
 ::: {.post name="Maram Bakiro" photo="images/maram2.jpg" page="people/maram-bakiro.html" date="January 1, 2027"}
 Maram starts as a post-doctoral research associate in the group.
 :::
