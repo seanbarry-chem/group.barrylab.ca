@@ -18,6 +18,12 @@ Maram starts as a post-doctoral research associate in the group.
 Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in Precursor chemistry.
 :::
 
+::: {.post date="December 9, 2026"}
+Barry Lab Christmas party at [Absinthe](https://www.absinthecafe.ca/).
+
+![](images/christmas-party-2026.jpg){fig-alt="The Barry Lab around a long table at Absinthe"}
+:::
+
 ::: {.post date="April 2026"}
 Our paper on atomic layer deposition of molybdenum carbide is out.
 
