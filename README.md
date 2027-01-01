@@ -25,9 +25,9 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 - [Seungjin Song](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/seungjin-song.qmd)
 - [Tanner Federico](https://github.com/seanbarry-chem/group.barrylab.ca/edit/main/people/tanner-federico.qmd)
 
-**Formatting:** `**bold**`, `*italic*`, `[link text](https://address)`, `CO~2~` for a subscript, `10^2^` for a superscript, `##` for a heading. Leave the lines between the `---` marks at the top, and any lines of colons (`:::`), as they are.
+**Formatting:** `**bold**`, `*italic*`, `[link text](https://address)`, `CO~2~` for a subscript, `10^2^` for a superscript, `##` for a heading. Leave the lines between the `---` marks at the top, and any lines of colons (`:::`), as they are, except when you add a news post.
 
-**Add a news item:** copy a line under `## News` on the home page and change it.
+**Add a news post:** on the home page, copy a whole post (from `::: {.post ...}` to its closing `:::`), paste it above the newest one and change it. Put the person's `name`, `photo` and `page` in the first line, or leave those out to post as Barry Lab with the icon. Lines starting with `>` make the link preview. Only the five newest posts show; older ones move under "Older news" by themselves. A post marked `.pinned` stays at the top.
 
 **Add a photo:** [upload it to `images/`](https://github.com/seanbarry-chem/group.barrylab.ca/upload/main/images), then use its file name in the page.
 
@@ -35,7 +35,7 @@ Click a page, change the text, then press **Commit changes** (keep "Commit direc
 
 ## Notes
 
-- One `.qmd` file per page; people are in `people/`. To add someone, copy a person's file and add a card to `index.qmd`. News items are a list in `index.qmd` too.
+- One `.qmd` file per page; people are in `people/`. To add someone, copy a person's file and add a card to `index.qmd`. News posts are in `index.qmd` too, and `assets/feed.lua` lays them out.
 - Preview locally with `quarto preview`. Stage drafts for review in [web-lab](https://github.com/seanbarry-chem/web-lab).
 
 - The logo, wordmark and icon in `assets/brand/` are shared by every barrylab.ca site. Use them unchanged.

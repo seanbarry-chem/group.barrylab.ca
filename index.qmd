@@ -2,17 +2,63 @@
 title: "The group"
 ---
 
-![Group picnic, Summer 2026 (Maram is taking the photo)](images/group_S2026.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
-
 ## News
 
-- **January 1, 2027** · [Maram](people/maram-bakiro.qmd) starts as a post-doctoral research associate in the group.
-- **December 2026** · Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in Precursor chemistry.
-- **2026** · Our paper on [atomic layer deposition of molybdenum carbide](https://doi.org/10.1039/D6TC00454G) is out in *J. Mater. Chem. C*.
-- **2026** · Seán's free, interactive textbook, [Atomic Layer Processing](https://atomiclayerprocessing.ca), is online.
-- **2025** · [Maram](people/maram-bakiro.qmd) is first author on [an aluminum formate MOF, grown by molecular layer deposition, for selective CO~2~ capture](https://doi.org/10.1021/acs.chemmater.5c02016) in *Chem. Mater.*
-- **2025** · Eden Goodwin is first author on [restructuring gold surfaces with N-heterocyclic carbenes](https://doi.org/10.1021/acsnano.4c17517) in *ACS Nano*.
-- **2025** · Our work with the Crudden and Ragogna groups on carbene-functionalized composite materials received US patent 12,409,473.
+:::: {.feed}
+
+::: {.post .pinned date="Summer 2026"}
+![Group picnic, Summer 2026 (Maram is taking the photo)](images/group_S2026.jpg){fig-alt="The Barry Lab at the 2026 summer picnic"}
+:::
+
+::: {.post name="Maram Bakiro" photo="images/maram2.jpg" page="people/maram-bakiro.html" date="January 1, 2027"}
+Maram starts as a post-doctoral research associate in the group.
+:::
+
+::: {.post date="December 2026"}
+Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in Precursor chemistry.
+:::
+
+::: {.post date="April 2026"}
+Our paper on atomic layer deposition of molybdenum carbide is out.
+
+> [Atomic Layer Deposition of Molybdenum Carbide and Substrate-dependent Reduction to Metallic Molybdenum](https://doi.org/10.1039/D6TC00454G)
+>
+> *J. Mater. Chem. C*
+:::
+
+::: {.post name="Seán Barry" photo="images/headshot.jpg" page="people/sean-barry.html" date="2026"}
+Seán's free, interactive textbook is online.
+
+> [Atomic Layer Processing](https://atomiclayerprocessing.ca)
+>
+> atomiclayerprocessing.ca
+:::
+
+::: {.post name="Maram Bakiro" photo="images/maram2.jpg" page="people/maram-bakiro.html" date="November 2025"}
+Maram is first author on an aluminum formate MOF, grown by molecular layer deposition, for selective CO~2~ capture.
+
+> [Molecular Layer Deposition of an Aluminum Formate Metal−Organic Framework for Selective Carbon Dioxide Capture](https://doi.org/10.1021/acs.chemmater.5c02016)
+>
+> *Chem. Mater.*
+:::
+
+::: {.post date="April 2025"}
+Eden Goodwin is first author on restructuring gold surfaces with N-heterocyclic carbenes.
+
+> [Atomic Layer Restructuring of Gold Surfaces by N-Heterocyclic Carbenes over Large Surface Areas](https://doi.org/10.1021/acsnano.4c17517)
+>
+> *ACS Nano*
+:::
+
+::: {.post date="2025"}
+Our work with the Crudden and Ragogna groups on carbene-functionalized composite materials received a US patent.
+
+> [Carbene-Functionalized Composite Materials](https://patents.google.com/patent/US12409473B2/en)
+>
+> US patent 12,409,473
+:::
+
+::::
 
 See [all publications and patents](publications.qmd).
 
