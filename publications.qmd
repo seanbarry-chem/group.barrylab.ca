@@ -4,7 +4,7 @@ title: "Publications and patents"
 
 ::::: {.reach}
 ::: {.red}
-![](images/sean-portrait.png){fig-alt="Seán Barry in the style of a Renaissance portrait"}
+![](images/headshot.jpg){fig-alt="Seán Barry"}
 
 **[Seán Barry](people/sean-barry.html)**
 
