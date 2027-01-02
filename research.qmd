@@ -54,7 +54,7 @@ A good precursor is volatile, thermally stable, and reactive at the right surfac
 Molybdenum carbide film loses carbon as carbon monoxide during annealing, leaving molybdenum metal.
 :::
 
-Lately, molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride called "MoNNICa"](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal (> 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.
+Lately, molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride called "MoNICCa"](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal (> 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.
 
 Our overall understanding of mechanism informs this deposition work. Each decomposition pathway we identify can become a design rule for the next precursor.
 
