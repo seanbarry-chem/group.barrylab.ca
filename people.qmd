@@ -86,7 +86,7 @@ PhD candidate
 BSc candidate
 :::
 ::: {}
-[![](images/derek.jpg){fig-alt="Derek Reid"}](people/derek-reid.qmd)
+[![](images/derek2.jpg){fig-alt="Derek Reid"}](people/derek-reid.qmd)
 
 **[Derek Reid](people/derek-reid.qmd)**
 

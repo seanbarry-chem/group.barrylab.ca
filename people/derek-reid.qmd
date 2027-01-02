@@ -4,7 +4,7 @@ subtitle: "BSc candidate"
 ---
 
 ::: {.portrait}
-![](../images/derek.jpg){fig-alt="Derek Reid"}
+![](../images/derek2.jpg){fig-alt="Derek Reid"}
 :::
 
 "**Maximum**" Derek Reid (BSc co-op student, he/him) is a BSc candidate working with [Marshall](marshall-atherton.qmd) in developing aminosilane-based small molecule inhibitors (SMIs) for atomic layer deposition (ALD). He is further working with [Peter](peter-gordon.qmd) to program a software interface for ALD tools.
