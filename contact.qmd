@@ -37,7 +37,7 @@ Nanofab services, shipping/receiving, and rates
 ## MintoCASE Building
 
 ::: {.rooms}
-- **5041B** [Deposition lab ([CU Nanofab](https://nanofab.barrylab.ca/))]{} [wet lab ext. 8318](tel:+16135202600,8318) [clean room ext. 1066](tel:+16135202600,1066)
+- **5041B** [Deposition lab ([CU Nanofab](https://nanofab.barrylab.ca/))]{} [[wet lab ext. 8318](tel:+16135202600,8318)<br>[clean room ext. 1066](tel:+16135202600,1066)]{.phones}
 :::
 
 All extensions are on 613-520-2600.
