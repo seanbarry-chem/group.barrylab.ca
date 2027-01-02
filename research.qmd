@@ -6,6 +6,12 @@ We develop precursors and processes for atomic layer deposition (ALD), and we we
 
 ## Mechanism
 
+::: {.fig}
+![](images/research/mechanism.png){fig-alt="Reaction scheme: a diatomic molecule X2 adds across two metal atoms at a surface by oxidative addition, and leaves by reductive elimination"}
+
+Oxidative addition of a diatomic gas on a metal surface, and its reverse, reductive elimination.
+:::
+
 The surface chemistry of ALD can be described as a list of steps borrowed from inorganic and organometallic chemistry, such as ligand association, oxidative addition, reductive elimination, and β-hydrogen elimination. We commonly use this framework [to discuss mechanism](https://doi.org/10.1016/B978-0-443-27509-8.00007-3), and it helps us to work out how precursors behave.
 
 For example, volatile molybdenum(VI) imides generally start thermolysis when the chelating ligand lets go at one end. [Locking that ligand into a rigid ring system](https://doi.org/10.1021/acs.organomet.4c00084) blocks this step and - in this example - raised thermal stability by 21 to 38 °C.
@@ -16,13 +22,37 @@ We compared [bis(imido), dioxo, and mixed imido-oxo molybdenum compounds](https:
 
 Area-selective ALD grows a film on one surface and not on a neighbouring surface. One way to do this is to protect a surface with a small molecule inhibitor (SMI). With our pals, the Crudden and Ragogna groups, we study N-heterocyclic carbenes (NHCs) as SMIs.
 
-- **They protect metals.** NHCs delivered from the vapour phase [prefer metals to dielectrics](https://doi.org/10.1021/acs.chemmater.4c00412), including cobalt and ruthenium, so different metal oxides can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma can then remove the NHC.
-- **They can be tuned.** Thermal analysis of [19 NHC derivatives](https://doi.org/10.1116/6.0004886) showed that heavier molecules are less volatile (a common rule for precursors), and that steric bulk at the nitrogen atoms changes the temperature at which the carbene is produced from its bicarbonate salt.
-- **They smooth surfaces.** A single exposure to an NHC can [smooth rough gold](https://doi.org/10.1021/acsnano.4c17517) at the Ångström scale, without adding or removing metal. We call this atomic layer restructuring (ALR).
+- ::: {.fig}
+  ![](images/research/nhc-selective.png){fig-alt="A bicarbonate salt loses water and carbon dioxide on heating, and the carbene binds to metal but not to the silicon dioxide beside it"}
+
+  Heating a bicarbonate salt releases an NHC, which binds to metal and not to the silicon dioxide beside it.
+  :::
+
+  **They protect metals.** NHCs delivered from the vapour phase [prefer metals to dielectrics](https://doi.org/10.1021/acs.chemmater.4c00412), including cobalt and ruthenium, so different metal oxides can be deposited selectively on silicon dioxide. Annealing or a hydrogen plasma can then remove the NHC.
+- ::: {.fig}
+  ![](images/research/nhc-volatility.png){fig-alt="Plot of 1 Torr temperature against molecular weight for the NHC salts, rising from about 90 to 190 degrees Celsius"}
+
+  Heavier NHC derivatives need a higher temperature to reach 1 Torr of vapour pressure (T~V~).
+  :::
+
+  **They can be tuned.** Thermal analysis of [19 NHC derivatives](https://doi.org/10.1116/6.0004886) showed that heavier molecules are less volatile (a common rule for precursors), and that steric bulk at the nitrogen atoms changes the temperature at which the carbene is produced from its bicarbonate salt.
+- ::: {.fig}
+  ![](images/research/restructuring.png){fig-alt="Four cross-sections of a rough gold feature: polishing leaves cracks, deposition adds material, etching removes it, and restructuring smooths it at the same size"}
+
+  Ways to smooth a surface: (a) polishing, (b) deposition, (c) etching, and (d) ALR with an NHC, which adds and removes nothing.
+  :::
+
+  **They smooth surfaces.** A single exposure to an NHC can [smooth rough gold](https://doi.org/10.1021/acsnano.4c17517) at the Ångström scale, without adding or removing metal. We call this atomic layer restructuring (ALR).
 
 ## Precursors
 
 A good precursor is volatile, thermally stable, and reactive at the right surface. Designing one is not complicated, but it is difficult.
+
+::: {.fig}
+![](images/research/molybdenum.jpg){fig-alt="Molybdenum carbide is deposited on an oxygen-containing substrate, loses carbon monoxide on annealing, and becomes a molybdenum film"}
+
+Molybdenum carbide film loses carbon as carbon monoxide during annealing, leaving molybdenum metal.
+:::
 
 Lately, molybdenum has been our main target. With the Lee group, we made a new [molybdenum imido cyclopentadienyl chloride called "MoNNICa"](https://doi.org/10.1039/D6TC00454G) that deposits molybdenum carbide by ALD. Annealing converts the film to metal (> 90% molybdenum), and the result depends on the substrate. It also turns out that oxygen in the film helps to remove the carbon.
 

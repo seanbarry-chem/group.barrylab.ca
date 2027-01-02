@@ -11,7 +11,7 @@ Maram starts as a post-doctoral research associate in the group.
 :::
 
 ::: {.post name="Eden Goodwin" photo="images/eden2.jpg" date="December 2026"}
-Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in Precursor chemistry.
+Eden has joined [Entalpic](https://entalpic.ai/) as an Application Lead in precursor chemistry.
 :::
 
 ::: {.post date="December 9, 2026"}
