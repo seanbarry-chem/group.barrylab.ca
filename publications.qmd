@@ -2,11 +2,17 @@
 title: "Publications and patents"
 ---
 
-::: {.feed .box}
-::: {.post name="Seán Barry" photo="images/headshot.jpg" page="people/sean-barry.html"}
-Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54bwAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5515-4734). Numbers starting with B are books and P are patents.
+::::: {.reach}
+::: {.red}
+![](images/sean-portrait.png){fig-alt="Seán Barry in the style of a Renaissance portrait"}
+
+**[Seán Barry](people/sean-barry.html)**
+
+[Google Scholar profile](https://scholar.google.com/citations?user=tkP54bwAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5515-4734)
+
+Numbers starting with B are books and P are patents.
 :::
-:::
+:::::
 
 ## 2026
 
