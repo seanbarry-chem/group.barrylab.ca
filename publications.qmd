@@ -6,9 +6,8 @@ title: "Publications and patents"
 ::: {.red}
 **[Seán Barry](people/sean-barry.html)**
 
-[Google Scholar profile](https://scholar.google.com/citations?user=tkP54bwAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5515-4734)
-
-Numbers starting with B are books and P are patents.
+Seán's [Google Scholar profile](https://scholar.google.com/citations?user=tkP54bwAAAAJ&hl=en) and [ORCID](https://orcid.org/0000-0001-5515-4734)\
+*numbers starting with **B** are books and **P** are patents*
 :::
 :::::
 

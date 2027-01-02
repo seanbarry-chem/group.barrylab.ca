@@ -91,9 +91,9 @@ tbody tr:nth-child(odd){background:var(--grey-10)}
 .reach>.dark{background:#2b2b2b}
 .reach>div>*{margin:0}
 .reach>div>*+*{margin-top:.45em}
-.reach strong{font:700 22px/1.2 var(--head)}
-.reach strong a{text-decoration:none}
-.reach strong a:hover{text-decoration:underline}
+.reach p:first-child strong{font:700 22px/1.2 var(--head)}
+.reach p:first-child strong a{text-decoration:none}
+.reach p:first-child strong a:hover{text-decoration:underline}
 .reach a:focus-visible{outline-color:var(--white)}
 .bl-text section>.rooms{max-width:50em}
 .bl-text .rooms ul{margin:0;padding:0;list-style:none;border-top:4px solid var(--red)}
