@@ -1,5 +1,4 @@
 -- Turns a {.feed} block of {.post} blocks into the home page news feed.
--- {.feed .box} draws its own outline, for a single post on another page.
 -- Each post takes name, date, photo and page; without a photo it shows the Barry Lab icon.
 -- Only the newest posts show. Older ones stay in index.qmd but are left off the page. Pinned posts always show.
 local SHOWN = 5
