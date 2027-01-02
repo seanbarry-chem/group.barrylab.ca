@@ -4,7 +4,7 @@ title: "Contact"
 
 :::: {.reach}
 ::: {.red}
-![](images/headshot.jpg){fig-alt="Seán Barry"}
+![](images/sean-portrait.png){fig-alt="Seán Barry in the style of a Renaissance portrait"}
 
 **[Seán Barry](people/sean-barry.html)**
 
@@ -14,7 +14,7 @@ Research, joining the group, and collaborations
 :::
 
 ::: {.dark}
-![](images/peter.jpg){fig-alt="Peter Gordon"}
+![](images/peter-portrait.png){fig-alt="Peter Gordon in the style of a Renaissance portrait"}
 
 **[Peter Gordon](people/peter-gordon.html)**
 

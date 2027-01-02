@@ -93,13 +93,13 @@ tbody tr:nth-child(odd){background:var(--grey-10)}
 
 /* Contact page: who to write to in two colour blocks, then rooms by building */
 .bl-text>.reach{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:50em}
-.reach>div{display:grid;grid-template-columns:96px minmax(0,1fr);column-gap:20px;align-content:start;padding:24px;color:var(--white)}
+.reach>div{display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:16px;align-content:start;padding:24px;color:var(--white)}
 .reach>.red{background:#d5161e}      /* the logo red, a little deeper so white text is easy to read */
 .reach>.dark{background:#2b2b2b}
 .reach>div>*{grid-column:2;margin:0}
 .reach>div>*+*{margin-top:.45em}
 .reach>div>p:first-child{grid-column:1;grid-row:1/span 4}
-.reach img{display:block;width:96px;height:96px;border-radius:50%;object-fit:cover}
+.reach img{display:block;width:48px;height:48px}
 .reach strong{font:700 22px/1.2 var(--head)}
 .reach strong a{text-decoration:none}
 .reach strong a:hover{text-decoration:underline}
@@ -112,7 +112,6 @@ tbody tr:nth-child(odd){background:var(--grey-10)}
 .bl-text .ship{max-width:50em;padding:20px 24px;border-left:4px solid var(--red);background:var(--grey-10)}
 @media(max-width:1100px){.bl-text>.reach{grid-template-columns:1fr}}
 @media(max-width:760px){
-  .reach>div{grid-template-columns:72px minmax(0,1fr);column-gap:16px;padding:20px 16px}
-  .reach img{width:72px;height:72px}
+  .reach>div{column-gap:14px;padding:20px 16px}
   .rooms li>strong{flex-basis:76px}
 }
