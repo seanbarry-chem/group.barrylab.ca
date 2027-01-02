@@ -4,8 +4,6 @@ title: "Contact"
 
 :::: {.reach}
 ::: {.red}
-![](images/headshot.jpg){fig-alt="Seán Barry"}
-
 **[Seán Barry](people/sean-barry.html)**
 
 Research, joining the group, and collaborations
@@ -14,8 +12,6 @@ Research, joining the group, and collaborations
 :::
 
 ::: {.dark}
-![](images/peter.jpg){fig-alt="Peter Gordon"}
-
 **[Peter Gordon](people/peter-gordon.html)**
 
 Nanofab services, shipping/receiving, and rates
